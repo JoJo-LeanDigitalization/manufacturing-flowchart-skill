@@ -98,15 +98,15 @@ All diagrams below are **native editable `.drawio` files** verified with `0` blo
 
 ---
 
-## Why This Skill Instead of Generic Flowchart Prompts?
+## How Is This Different from Asking AI to Draw a Flowchart?
 
-| Dimension | Typical Prompt-Only Flowchart Skills | `manufacturing-flowchart-skill` V1.9 |
+| Area | Plain AI Prompts | `manufacturing-flowchart-skill` V1.9 |
 | --- | --- | --- |
-| **Business Rigor** | Draws happy-path boxes; drops role handoffs, approval evidence, and rework loops | Enforces **PDCA (`P → D → C → A`)**: traces one physical item/order/record, explicit release criteria, missing-info client questions, and rework re-check targets |
-| **Visual Grammar** | Plain rectangles + chaotic routing | Native grouped stencils (`01` Action + icon, `09` System window, `03` Wait, `58`/`59` manual & electronic flows, `141`/`142` flush Start/End) + semantic border/fill/line colors |
-| **Verification** | "Looks good to me" | **Dual automated scripts**: `compare-connections.py` (XML anchor/waypoint diff) + `audit-layout.cjs` (headless Chromium + draw.io **18-metric geometric audit**) |
-| **Reliability Proof** | Unmeasured | **10/10 official examples** (183 edges × 2 langs) pass with 0 errors; **L4 `pass^3 = 3/3` (100%)** isolated first-shot + anonymous blind PNG reading ([full evidence](evals/README.md)) |
-| **Multi-Agent Ready** | Single IDE prompt | Works across **Codex**, **Antigravity**, **DSH (DeepSeek Harness)**, **Claude Code**, and **Cursor**, with bilingual ZH (`flowchart-drawing`) & EN (`flowchart-drawing-en`) skills |
+| **Process Rigor** | Only draws the happy path; drops handoffs, approvals, and rework loops | **Covers real shop-floor logic**: clarifies who hands off what, where missing prerequisites go, where rework re-enters, and marks gaps as `? Verify with client` |
+| **Visual Clarity** | Plain boxes with crossing lines and overlapping text | **Standard manufacturing symbols & semantic color**: action icons inside steps, distinct frames for manual vs. system work, waiting states, and clean flush connectors |
+| **Auto QA** | Relies purely on eyeballing screenshots | **Built-in automated inspection**: renders the real diagram and checks 18 layout defects (crossed labels, line-through-box, arrow tip gaps, overflowing titles) |
+| **Proven Quality** | Unverified one-off demos | **Blind-tested on unseen complex briefs**: 10/10 examples pass with 0 errors; 3/3 consecutive first-shot blind reads passed, including real edit-and-reopen checks ([eval report](evals/README.md)) |
+| **Easy Setup** | Manual JSON/TOML tweaking that breaks easily on Windows paths | **One-click Windows setup** with automatic config backups; works cleanly across **Codex, Antigravity, DSH, Claude Code, and Cursor** |
 
 ---
 
