@@ -16,6 +16,8 @@
 
 > Asking AI for a flowchart usually gives you a rough sketch that skips rework loops, crosses arrows over text, and has to be redrawn by hand.
 > This open-source kit combines **battle-tested business rules, manufacturing icon stencils, a live offline draw.io canvas, and automated layout checks** — so AI produces clear, editable `.drawio` diagrams ready for real operational sign-off.
+>
+> **Just need the standalone layout auditor for standard draw.io?** See our companion CLI repo: [drawio-ai-lint](https://github.com/JoJo-LeanDigitalization/drawio-ai-lint) (works out of the box with standard `diagrams.net` — no custom editor required).
 
 ---
 
