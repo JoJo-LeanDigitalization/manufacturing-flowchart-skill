@@ -1,0 +1,514 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="m07-v16-redraw" name="Equipment Downtime, Repair, and Restart">
+    <mxGraphModel grid="1" gridSize="10" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="doc-title" value="Equipment Downtime, Repair, and Restart" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=36;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="52" y="15" width="1510" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="doc-subtitle" value="Machine M-07  ·  Maintenance work order T-017  ·  Bearing B-04 × 1  ·  Training case" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#507078;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="54" y="66" width="1650" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-1" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="104" width="2110" height="284" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-2" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="400" width="2110" height="920" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-3" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="1332" width="2110" height="626" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-4" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="1970" width="2110" height="461" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-5" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="2443" width="2110" height="195" as="geometry"/>
+        </mxCell>
+        <mxCell id="reject-background" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#F8EFE6;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="50" y="651" width="249" height="262" as="geometry"/>
+        </mxCell>
+        <mxCell id="waiting-background" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#F7F1E6;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="1700" y="800" width="420" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="rework-background" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#F8EFE6;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="568" y="1790" width="1443" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage-one" value="01  Protective Stop and Work Order" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=17;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="125" width="360" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage-two" value="02  Parts Approval, Readiness and Handover" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=17;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="421" width="438" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage-three" value="03  Repair, Test Run and First-Article Inspection" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=17;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="1353" width="482" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage-four" value="04  Restart by Permit and Close After Recording" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=17;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="1991" width="532" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="start" value="Start" parent="1" vertex="1" style="shape=stencil(pVRbcoQgEDwN/zxWK/lMbZIL5ASUYiRxxUU2urcPOKzWYDSbyo/SMw3dM8VAxLGvZacIp608KSKeCedvTlrnI9JaM3jslwNkGM0B14DzA0DZd6pwEKv0qEoI986aTzXo0kW+bmtltQtZ8ULEsTJWvVtzaUvAjW5VITu/NXynLZCdjiP8daF9GN362PTbJHYyKIfVyXyFIkfgRtvXWFX+w/lb5MNDQvaLRQYqvscCy7AHseshp/9gZwn5fJFlILOEHTEHOPKYjlpXjtqxIc0o1hZ0X5xRgdVFIr8cGANi38BsFxd3b/F5Wn2inj3+qfNsv1nZPjvtFcdeb/y5VRx7XV3VRJ0j9dUU/KJ+u4OzeobVV3e0aEyPRgNNTqWbZj09fpG+ET4ET5ZH9Gki028=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#307957;strokeColor=#235E45;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=9;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;">
+          <mxGeometry x="62" y="253" width="78" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="start-caption" value="M-07 in use" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#507078;fontStyle=0;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="43" y="304" width="116" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="stoppage" value="M-07&lt;br&gt;Protective stop" parent="1" vertex="1" style="shape=stencil(pZbbboMwDIafJvfkxOFyYuw9UpoOVAoIGN3efoAXaQ5rtRgJCdmGL3/+OEqYzMfK9JaJqDU3y+QrE6KYbTst7yV5hwxXGuIK4iSF0Iy9LSfIzWaozamxUBmnobvae32efn6p28oO9YaVBYtelm/WR+YnU17fh+6jPaOCK/dmJewKrnzr5lX8JwwSweBfEMkMQibenhCauv1F4AojeDgiQQSehhNEhhBuWkEIrCIJJyhvHjIcoVOMIHgpMEGEIzKvKQiEGIvQhLbi2ApCU3COF0QQvOAKm8EpO8TrTknSoRHDyTqiQ1E8lXhZYkKLco7bQxP2mr+2CUFHhi2NVTgi9VQQZuKUOxUEhI4Pq1DpYS8EtjMhdLnAKjShQbEVMWWreTvtXyLKphvtw69kvuR35/KWfXCYy/zSDfbJKX+pmwauDH+MupF3gC0LlxdZfAM=);html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=15;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.7;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontStyle=1;fontFamily=Noto Sans CJK SC;spacing=0;">
+          <mxGeometry x="257" y="226" width="183" height="98" as="geometry"/>
+        </mxCell>
+        <mxCell id="stopped" value="M-07 stopped&lt;br&gt;&lt;br&gt;Restart only&lt;br&gt;with permit" parent="1" vertex="1" style="shape=rectangle;rounded=0;aspect=fixed;perimeter=rectanglePerimeter;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.85;strokeColor=#2B5362;fillColor=#CDEFFC;fontColor=#183D49;fontFamily=Noto Sans CJK SC;spacing=0;">
+          <mxGeometry x="558" y="214" width="122" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="open-ticket" value="Production operator&lt;br&gt;opens maintenance&lt;br&gt;order T-017" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=64;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="849" y="231" width="337" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="open-ticket-act" value="Open" parent="open-ticket" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="open-ticket-obj" value="Paper&lt;br&gt;order" parent="open-ticket" vertex="1" style="shape=stencil(nZXLcoMgFIafhm0HIbFmmTHpuq/AKFZaAxZMYt++3KYKRlq7Uc7h4/xcfhTgUrWkpwBBTi4U4BNA6FUyPtBa51RL6aAzunl3fTl0YevDwoVE9bQaXK5hoxls0mqQ4oPeWT14nvGWSmZL4jPAZSMkfZPiymsXd4zTd8G4HmtfdpDrtwUBepnAivQ6ZZ6rWE+MsmldxM2scnRs5pfx5cLdg+oTjIsN8D4L4Ox5C52jiP68EnMOYxbhPs79XEbkp3bw/SjsX1GPdmFBR+pFWryItOO1hNrhnuablCPhn2WgxwdUdULReUI3JmM0rOucT+eIIrcgNlQlOiGN4+zbSgGEz3l5Oh7+6LvISvstvvvNSjBN/2cXJFWDvqHBxsyutP4qTFcbPcWKq5cvD2aKcHJdkVMWdLI2Tptwh9J0svYObqm9oNO1i7QzcJoOjnZ5rLoRf3h1yv0IdASPFobf);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FBF4E9;strokeColor=#705635;fontFamily=Noto Sans CJK SC;fontSize=10;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="279" y="20" width="40" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="request-part" value="Technician submits a request for&lt;br&gt;1 B-04 bearing to the team lead" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1432" y="231" width="351" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="request-part-act" value="Submit" parent="request-part" vertex="1" style="shape=stencil(zVfbcpswEP0a3tGNy2ONwy/0mTFyTeMgF0ji/H0BSbZ3HS2h06Sd8RhWOmjF7lmdJRJFf6hOOuJxWz3pSGwjzr+b7nEcOFRtbV50N46M1qudY7G09sHaaWLNqj/p3WDH9s1Z13a4HzrzqF+benD4pj3orhmmWfEQxd9GzPUnir3p9I/OPLf1O9MedGxa/dM07WjNl3lh+9DsNOLl9LQF7qrTODT9B2ABJ331om/X2jfH484cTTetNl/n9SIuyvQhKQrk+lRNbzzdPZl5obOLn7DAN2fyd7Z8RXMF0BkC/3qu6gnM7LRgDu1sl5ozd9Pu8TdnM0b6VnCnHKORc5VC59i7YtA7z0nvIoXe6Thd3tyZMYlmikbvjqYHuR9vrvmciGBpfQvpdD+M3P2LtNpsttlWfJBWq1iFOEgngmVrQguzJuR/GdmyLIsShygYWbmGiCpfg05QbOmCRGiFuYFKQtLo9akIxD0UOBwKersIvRSKlEbDnUh0Oih6JwmNJteWq+hxhwY5+JJSWKVdkICcPgoEh2cSFi+IlhB9VzhIbaRPklcbBdXmspxXG9o70g+vXSFVhqW1wFWGuIqj9m+OwDV5zxHH6VhmMJMSawDKZIoy6TPnM5nGMJNyoXphhSmao4rR6AXWefwZ7c3vVeF3J1knsRAj7xxHKoPeL+L7Me8S8jLBnMf9HW4uc+hdoe4yWWAJ7MESuoZyTqP/pK8IsV3Cnd1FEXMC9b0KZeXSRqM4hZQNqo/CWflyhcj5pixwXYRil0FOLdRqDvVkQTtZjEhANxTo0PIdw6e2ovMigU/Yec5+a98M/wY=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F3F5EA;strokeColor=#365953;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1" parent="1" source="start" target="stoppage" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s2" parent="1" source="stoppage" target="stopped" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s3" parent="1" source="stopped" target="open-ticket" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s4" parent="1" source="open-ticket" target="request-part" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#2B5362;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s4-label" value="Assign paper work order T-017" parent="s4" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="split" value="" parent="1" vertex="1" style="rounded=1;arcSize=18;html=1;fillColor=#2B5362;strokeColor=#2B5362;perimeter=rectanglePerimeter;points=[[0.25,0],[0.5,0],[0.75,0],[0.25,1],[0.5,1],[0.75,1],[0,0.5],[1,0.5]];container=0;whiteSpace=wrap;">
+          <mxGeometry x="464" y="509" width="1122" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="both-ready" value="" parent="1" vertex="1" style="rounded=1;arcSize=18;html=1;fillColor=#2B5362;strokeColor=#2B5362;perimeter=rectanglePerimeter;points=[[0.25,0],[0.5,0],[0.75,0],[0.25,1],[0.5,1],[0.75,1],[0,0.5],[1,0.5]];container=0;whiteSpace=wrap;">
+          <mxGeometry x="464" y="974" width="1122" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="split-caption" value="Team lead approval and stock check start in parallel" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#507078;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="515" y="478" width="465" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="join-caption" value="The same request must be approved and fully stocked" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1025" y="937" width="510" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="approve-request" value="Team lead reviews&lt;br&gt;this bearing request" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="375" y="565" width="270" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="approve-request-act" value="Review" parent="approve-request" vertex="1" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="19" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="approved" value="This request&lt;br&gt;approved?" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=15;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="377" y="696" width="266" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="check-parts" value="Storekeeper checks&lt;br&gt;bearing ID and stock&lt;br&gt;against the request" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=15;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1410" y="565" width="260" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="check-parts-act" value="Check" parent="check-parts" vertex="1" style="shape=stencil(rVTbboMwDP2avEPCJX2cuvVtHxFBGFlTEgFbu79fErcFMy7aVgkBdo59nGPLhO27WlhJaNSIkyTsmVD6KnrZKqGd86h653A/ZzjaZWDWYGYcTNFZWfTgq9RFluDu+tYc5VmV/RWvmtplDinZC4meHGZ42L4yrXxrzUdTzhzfQFo18t2oxlnhExJDUCAl9OCjAVgI61z+vQBbIJFaK9t5WS4QGUcQ9nU1OZIlzpEsN/NeSqW0BjE2mVsv5J2WMUybr9Lyv9Na4Xvkg07mc3TvNEMFsHRG5AGdpbPlLqDzZD13oU0nxw73M9T5iMth/t16tfxXaIrQ6bQ1GB1voB+mxI+5nnSMZWjAKB4w+o+5Hu8Cl3/YCWySc6lZeYwqTTb0x3ObJqtojtHJtCYk98aFA3phk4UzWLgj9zc=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="19" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="stock-ready" value="1 B-04 bearing&lt;br&gt;in stock?" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=15;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="1430" y="696" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="reject-heading" value="Approval Denied" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#895022;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="67" y="662" width="200" height="27" as="geometry"/>
+        </mxCell>
+        <mxCell id="request-rejected" value="Request denied&lt;br&gt;Stop waiting&lt;br&gt;Do not issue" parent="1" vertex="1" style="shape=rectangle;rounded=0;aspect=fixed;perimeter=rectanglePerimeter;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.85;strokeColor=#2B5362;fillColor=#CDEFFC;fontColor=#183D49;fontFamily=Noto Sans CJK SC;spacing=0;">
+          <mxGeometry x="65" y="689" width="114" height="114" as="geometry"/>
+        </mxCell>
+        <mxCell id="hold-other-record" value="T-017 awaits part&lt;br&gt;M-07 stays stopped" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#895022;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="65" y="824" width="208" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="waiting-heading" value="Request still valid. Part still missing." parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#895022;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1718" y="809" width="380" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="wait-stock" value="Storekeeper awaits a&lt;br&gt;B-04 bearing for this request" parent="1" vertex="1" style="strokeWidth=1.9;html=1;shape=mxgraph.flowchart.delay;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=16;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#936900;fillColor=#FFE69A;flipH=0;fontFamily=Noto Sans CJK SC;fontColor=#183D49;spacing=0;">
+          <mxGeometry x="1740" y="845" width="290" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="make-issue" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+          <mxGeometry x="874" y="1038" width="302" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="make-issue-title" value="Warehouse System (WMS)" parent="make-issue" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=12;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="14" y="1" width="274" height="17" as="geometry"/>
+        </mxCell>
+        <mxCell id="make-issue-process" value="Generate one stock issue note&lt;br&gt;per request number" parent="make-issue" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="10" y="25" width="282" height="63" as="geometry"/>
+        </mxCell>
+        <mxCell id="deliver-part" value="Storekeeper issues 1 B-04&lt;br&gt;bearing per the issue note" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1337" y="1041" width="283" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="deliver-part-act" value="Issue" parent="deliver-part" vertex="1" style="shape=stencil(pZTvcoMgDMCfhu81Uasfd9265+AUJ5sFT+zavn3BbLPYSs955ylJfvlDDDDcmZq3gsFG8YNg+MoA3rUujdVIY47WAnZ5IkuekliTmGYkctOKoiddJc+iJLXpO/0lTrLsf3ipatHJ3lnxjW1eLDM+uKt0Jz46fVTlA/Mv1EglPrVUVho+Q2ByGpIy2DtvAgveWpV7z2AzSVruSnZRDvrbNedMAWJyvpAE2YOUIwy5R+dBOFkUOolW0EmYzv4P39VRNNqIW4VdjL2tZNPQjDz9IZ2br7+skZ8WwRtSQG9IIZ0UtSDt3BxMC9gGmxRHYdqPPR2yOBgbn9Bew1fuGlMvV4zByra4gsbwrnO/o3F4SCexU1hCJ+G6Jz25o1efgMFj5mYcbHR/36iv);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="receive-part" value="Technician signs for&lt;br&gt;the bearing and&lt;br&gt;stock issue note" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1780" y="1041" width="250" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="receive-part-act" value="Sign" parent="receive-part" vertex="1" style="shape=stencil(rVZbdoIwEF0Nvz0kk0T97PGxga6AI1HTIlh8774JwdoZNREpH5CZXCZ3npDAeLvKNjrhaZmtdQKThPMPsyytYlHV9p7rwhx0fbZ6Kx09QgkvrrwolRez7UbPd163MCede/V2V1df+mjyXYs35UrXZud2YZrA2J6kl3W1L3MvF6bUn5VxJJpH85LfbwwmfHYFzrONVbn7Q9hfAtaHKxF443eh86ponPfPBppwACaHSpEXFqYo7sOnapZOJwS+ydzZbrWuDi7sp5aJx529xNgdR69gNkJoEQTDoItpguajIJozhIZh2HYX05GA2MU1lC4HPnH/Hmq38RcdIR2JNWL9PONuJAgaaHm8SIJxZHYQ5oArlMku6IsDzzJ+3IKz5nqyBdkQs6CdjjmLUQ+0pGOH9PewB/qGSY9WIb0CYSLAwuhXqx8XnqC19L3Pcodm2P9zK4vWhxNv9y/hamWg3UTsQYrtgQrbu5z3kN+A8CP2ACL2SNAVjg5Fv947cjJ6p10e+jwOUvlbAvEhLHCtROYqdvLmFIyWuGAYHSckIVLihJB8qBTnI/LBUOTwcPYECUN4ipCgCepYEH0T4h5zQeCRw8K0Jc7epZ/7zoVuRRGLdISEXdC/VKvy/85WSt8bcPoD);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="post-issue" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+          <mxGeometry x="1764" y="1195" width="282" height="91" as="geometry"/>
+        </mxCell>
+        <mxCell id="post-issue-title" value="Warehouse System (WMS)" parent="post-issue" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="14" y="1" width="254" height="17" as="geometry"/>
+        </mxCell>
+        <mxCell id="post-issue-process" value="Post stock issue against&lt;br&gt;the signed issue note" parent="post-issue" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="10" y="25" width="262" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="s5" parent="1" source="request-part" target="split" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1607.5" y="465"/>
+              <mxPoint x="1025" y="465"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s5-label" value="Same request (B-04 × 1)" parent="s5" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="-0.03" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s6" parent="1" source="split" target="approve-request" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.0409982;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s7" parent="1" source="split" target="check-parts" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.9590018;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s8" parent="1" source="approve-request" target="approved" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s9" parent="1" source="check-parts" target="stock-ready" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s10" parent="1" source="approved" target="request-rejected" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s10-label" value="Denied" parent="s10" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s11" parent="1" source="approved" target="both-ready" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.0409982;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s11-label" value="Request approved" parent="s11" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="62" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s12" parent="1" source="stock-ready" target="both-ready" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.9590018;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s12-label" value="Part ready" parent="s12" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="-72" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s13" parent="1" source="stock-ready" target="wait-stock" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#936900;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1705" y="746"/>
+              <mxPoint x="1705" y="886"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s13-label" value="Part missing" parent="s13" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#936900;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="-0.76" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s14" parent="1" source="wait-stock" target="check-parts" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#936900;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2087" y="886"/>
+              <mxPoint x="2087" y="608"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s14-label" value="Recheck this request after delivery" parent="s14" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#936900;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0.55" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s15" parent="1" source="both-ready" target="make-issue" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s16" parent="1" source="make-issue" target="deliver-part" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s16-label" value="Stock issue note" parent="s16" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s17" parent="1" source="deliver-part" target="receive-part" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s17-label" value="Bearing and issue note" parent="s17" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s18" parent="1" source="receive-part" target="post-issue" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s18-label" value="Signed for" parent="s18" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="54" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repair-entry" value="" parent="1" vertex="1" style="shape=stencil(tVTRboMwDPwaXhEkHbDHinX/kdFQvIUkCqHd/n4GwwpdC+u0SQji88V3IZYDnjeVsDJgkRa1DPhTwNhWeem08HDscCt81eC3lu6AMcPliXgZo7CicJNSKBorC0/YUTgQL2rY13hn3uQJ9n7YArqSDnyX5bsg2iLn/PC8MFpjKTC6uZKfsLCwAI11oncqHIVsMPcxABRZlKslHm+Gno+uZNlVAW1bT7mAPd+tnWa/0XZwqP5A/GGmHf9M27R+RZTniC9fCM9L4+TBmVbvF2wr0PLVgMao/9Dh+01TfSIWwiLUvW/Qboh0XUtVatO38fB/4iyMNtduZ6a6xM8W+Zt4RmbJutnR8txowsPH5A6j3/n/ZnSx0DgFvmRxcb4MmgCrtyeVAttMRHh60deMjcAwjNLZLLo0UYJSK9q90xsN3OdoUE7gTw==);html=1;container=0;fillColor=#347461;strokeColor=#347461;strokeWidth=2.8;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183F49;">
+          <mxGeometry x="441" y="1541" width="94" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="merge-caption" value="Either path enters the repair step" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="557" y="1552" width="370" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="repair" value="Technician repairs the&lt;br&gt;fault on M-07" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="615" y="1621" width="266" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="repair-act" value="Repair" parent="repair" vertex="1" style="shape=stencil(rVbtdoIwDH0a/tMPKP50zr1HD9TZDVsEnPr2aymVpQpDtnM8QtL03nCTBiKyafa8EhGOFT+IiLxGGG+PJ1kdhGqN98ClaoXiKjcx2DjOLiaLnbl3ZkqdyZtK5K3z7eRFFM7dtLX+FGdZtH28VHtRy9aukm0Ur03M8CObna7Fe61Pqniw7INqy4Tji0NExFFde5OBdBnIlmTOjPCbxTd8sixdjoN3FisDpCngpCkg9Qn+nZRAVrQCtAhWhi1nrbgtl9100F9i4KcY8PvHvlGUUo1HExpEm5uBaJEeOIYMGdCDEKBH8l9VSAFpQgFpguDxeJ7UyfihpTJWd+mQ3KG41zvnlXHZ/5GwkWeymeS61LXd3V27/REm62Szfn2Zg+HL93DZBwUtlEH1plsohQX2HTWVlac9nnhhgRAkuiLYjRfcM/kp0ts4nBQBXsognm8vj8dCvHR+6oEG8NCTcJrAaIZgdDgFgmhYDYIW6+tfCzd9V4EeFOpBw2kQ4LEAj7KgXkmAt1jfBL4/UjSdmD/gPjHfOD6xW4Pjh3jPaEoTSJWspqnuDlNe6ub36Qbm8KwBZfwjL+puzX1Y/HT7m28=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F2F6;strokeColor=#244F63;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="trial" value="Technician runs a test&lt;br&gt;and records the result&lt;br&gt;on paper order T-017" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="990" y="1621" width="303" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="trial-act" value="Test" parent="trial" vertex="1" style="shape=stencil(vVjbcqJAEP0a3pkr8LiV3X3eX6AEIxsjLuJG/z7AMGgfZHCIpiplnOHQ3dOnb2MgXg6bdJ8HPNyl73kgfgac/6nK7Liqi3LXbH+U1Vuz134zT+PYLDdmGWmzTA/7fFWbvXVxyjOzfair8i3/KLK6xxe7TV4VdftU/ArCHw3m8ide1mWVv1blcZfdeGxB22KX/y2L1rzuXyfYvNQpDfjv9m0DXKX7Zqv9nIBNKNmnrcmtlPfyf+ugkxHAuHn73C/FDZ0XtAi/go7nDb32yZUgaiRnTrU8oWgO6H/HNGvRrH/em3WG9Yn36/6QZ06f33MMUMWkW9VAhl0nYPpqWx7y643my4XZdbHdmghdHA4xZUw6Hc2c0eDlGEYdI4CCkPoFww6kDXF3W5pAL3vYDXGpvNIB0NqJjt3gp0eCJPojTCJqrCZgiWED/ERAD/DDFOXH0rkgrmzuT+Z2DKpmGGT0nB6GQYmKiCDl9i6gR1w8PRYovUr5WDtCE+PuNKxqm/EUDaqvkn1HVz2HG2L7oP4B7hDUH9rtD0BHGGJUdpT4yAb0SPYSX0+d2vrVBr87VTTtDSJyFzvuQnskFghSbiMjWpEVtluKBgeM0E9PQz8G4HAz6C8wAAHspXaOgUcGsKYtDar3KIATLzScWt7vPrcgd95oOiVIdwBHED/qfiOxg1tJjDYw21c19NVRHoI8DfOfbRpWngJ5cnGBkLR3CKyvOEom1DCcVSTMkoIt9qnEy0ECqrRT1Sg0YFb59qGB02gbjVY4quFUGNLjD03frhenmKADykxmSzjGzGw7sMSo2QOLyfJjgCqFlyYNqnC4dVcH64fblcfHMAFUKqQSbtQzRQ4CacTXw28+UCLc9zQJdx/MSp8O1qEnfjPqnplft662PwE=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="inspect" value="Inspector checks the&lt;br&gt;first article for&lt;br&gt;M-07 restart" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1450" y="1621" width="250" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="inspect-act" value="Inspect" parent="inspect" vertex="1" style="shape=stencil(pZbbboMwDIafJveQhNPlxLr3QCWMaBRQYGv39oMGBDbUNKvUi8T55EP8x5SJtCuzVjHu1dlFMfHOOE+zSrfKDKvBfLU234vtvrT7MLTbrGvVube2Qt9Ubs1db5ovddV5P/G6LpXR/XgqTsx7G5jlJ9KiMerTNN91vnM8Q202ejsNq0vzM6Z8s74jG/N3ytS3W8Y/LFzpegX7EtDCBfZDmvZ8Ct+taq6N9sQPAgcv0DIiaQ7pQP63JuwoJsOGEPYc4E2XzlXTqbVhWCxaKnRVWbkelPVYgCKGCQRktoiWJCyRAmlxYzp4vlmwIsmhouhmIVomtKLgez0QAqbp6xJO2kb0pkpaOE+KxozzcSkHSYWDKSt8MGQ5lv2eVnEEIWCECESYXU4RcKdefAghvNCDeYlozhGNpjx38Y3ozU0i34mT74TK2+GVxQeDC4ZF9EFJiXDxjehNK1yEf6cffNDvZ/Yfx8r8Bw==);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F3ED;strokeColor=#23594B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="quality-result" value="M-07 first&lt;br&gt;article passes?" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=15;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="1800" y="1610" width="220" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="rework-heading" value="First Article Fails  ·  Return the Same Work Order" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#895022;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="591" y="1799" width="620" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="reject-first-piece" value="Inspector records the first article&lt;br&gt;failure on T-017 and returns it" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#AA4717;strokeWidth=2.5;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1120" y="1825" width="338" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="reject-first-piece-act" value="Return" parent="reject-first-piece" vertex="1" style="shape=stencil(zVfbcpswEP0a3tGNy2ONwy/0mTFyTeMgF0ji/H0BSbZ3HS2h06Sd8RhWOmjF7lmdJRJFf6hOOuJxWz3pSGwjzr+b7nEcOFRtbV50N46M1qudY7G09sHaaWLNqj/p3WDH9s1Z13a4HzrzqF+benD4pj3orhmmWfEQxd9GzPUnir3p9I/OPLf1O9MedGxa/dM07WjNl3lh+9DsNOLl9LQF7qrTODT9B2ABJ331om/X2jfH484cTTetNl/n9SIuyvQhKQrk+lRNbzzdPZl5obOLn7DAN2fyd7Z8RXMF0BkC/3qu6gnM7LRgDu1sl5ozd9Pu8TdnM0b6VnCnHKORc5VC59i7YtA7z0nvIoXe6Thd3tyZMYlmikbvjqYHuR9vrvmciGBpfQvpdD+M3P2LtNpsttlWfJBWq1iFOEgngmVrQguzJuR/GdmyLIsShygYWbmGiCpfg05QbOmCRGiFuYFKQtLo9akIxD0UOBwKersIvRSKlEbDnUh0Oih6JwmNJteWq+hxhwY5+JJSWKVdkICcPgoEh2cSFi+IlhB9VzhIbaRPklcbBdXmspxXG9o70g+vXSFVhqW1wFWGuIqj9m+OwDV5zxHH6VhmMJMSawDKZIoy6TPnM5nGMJNyoXphhSmao4rR6AXWefwZ7c3vVeF3J1knsRAj7xxHKoPeL+L7Me8S8jLBnMf9HW4uc+hdoe4yWWAJ7MESuoZyTqP/pK8IsV3Cnd1FEXMC9b0KZeXSRqM4hZQNqo/CWflyhcj5pixwXYRil0FOLdRqDvVkQTtZjEhANxTo0PIdw6e2ovMigU/Yec5+a98M/wY=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F3F5EA;strokeColor=#365953;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="17" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="receive-return" value="Technician takes back&lt;br&gt;original work order T-017" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="591" y="1825" width="281" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="receive-return-act" value="Receive" parent="receive-return" vertex="1" style="shape=stencil(zVfbcpswEP0a3tGNy2ONwy/0mTFyTeMgF0ji/H0BSbZ3HS2h06Sd8RhWOmjF7lmdJRJFf6hOOuJxWz3pSGwjzr+b7nEcOFRtbV50N46M1qudY7G09sHaaWLNqj/p3WDH9s1Z13a4HzrzqF+benD4pj3orhmmWfEQxd9GzPUnir3p9I/OPLf1O9MedGxa/dM07WjNl3lh+9DsNOLl9LQF7qrTODT9B2ABJ331om/X2jfH484cTTetNl/n9SIuyvQhKQrk+lRNbzzdPZl5obOLn7DAN2fyd7Z8RXMF0BkC/3qu6gnM7LRgDu1sl5ozd9Pu8TdnM0b6VnCnHKORc5VC59i7YtA7z0nvIoXe6Thd3tyZMYlmikbvjqYHuR9vrvmciGBpfQvpdD+M3P2LtNpsttlWfJBWq1iFOEgngmVrQguzJuR/GdmyLIsShygYWbmGiCpfg05QbOmCRGiFuYFKQtLo9akIxD0UOBwKersIvRSKlEbDnUh0Oih6JwmNJteWq+hxhwY5+JJSWKVdkICcPgoEh2cSFi+IlhB9VzhIbaRPklcbBdXmspxXG9o70g+vXSFVhqW1wFWGuIqj9m+OwDV5zxHH6VhmMJMSawDKZIoy6TPnM5nGMJNyoXphhSmao4rR6AXWefwZ7c3vVeF3J1knsRAj7xxHKoPeL+L7Me8S8jLBnMf9HW4uc+hdoe4yWWAJ7MESuoZyTqP/pK8IsV3Cnd1FEXMC9b0KZeXSRqM4hZQNqo/CWflyhcj5pixwXYRil0FOLdRqDvVkQTtZjEhANxTo0PIdw6e2ovMigU/Yec5+a98M/wY=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F3F5EA;strokeColor=#365953;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="17" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="s19" parent="1" source="receive-part" target="repair-entry" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.16;exitY=1;exitPerimeter=0;entryX=0.78;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1820" y="1165"/>
+              <mxPoint x="1675" y="1165"/>
+              <mxPoint x="1675" y="1450"/>
+              <mxPoint x="514.32" y="1450"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s19-label" value="First repair starts after receipt" parent="s19" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="-0.12" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s20" parent="1" source="repair-entry" target="repair" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="488" y="1665"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s21" parent="1" source="repair" target="trial" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s22" parent="1" source="trial" target="inspect" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#2B5362;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s22-label" value="T-017 + test log" parent="s22" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=12;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s23" parent="1" source="inspect" target="quality-result" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s24" parent="1" source="quality-result" target="reject-first-piece" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1910" y="1866"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s24-label" value="First article fails" parent="s24" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0.1" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s25" parent="1" source="reject-first-piece" target="receive-return" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#AA4717;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s25-label" value="Original T-017 with failure recorded" parent="s25" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reverse" parent="1" source="receive-return" target="repair-entry" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0.22;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="352" y="1866"/>
+              <mxPoint x="352" y="1499"/>
+              <mxPoint x="461.68" y="1499"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reverse-label" value="Repair again" parent="reverse" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0.75" y="0">
+            <mxPoint as="offset" x="0" y="-14"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="issue-permit" value="Inspector signs&lt;br&gt;M-07 restart permit" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1733" y="2124" width="254" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="issue-permit-act" value="Issue" parent="issue-permit" vertex="1" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="permit" value="M-07 Restart Permit&lt;br&gt;Valid for this stop only" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.document2;whiteSpace=wrap;size=0.25;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=15;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;spacingRight=72;spacingBottom=10;">
+          <mxGeometry x="1361" y="2123" width="275" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="permit-medium" value="Paper" parent="permit" vertex="1" style="shape=stencil(nZXLcoMgFIafhm0HIbFmmTHpuq/AKFZaAxZMYt++3KYKRlq7Uc7h4/xcfhTgUrWkpwBBTi4U4BNA6FUyPtBa51RL6aAzunl3fTl0YevDwoVE9bQaXK5hoxls0mqQ4oPeWT14nvGWSmZL4jPAZSMkfZPiymsXd4zTd8G4HmtfdpDrtwUBepnAivQ6ZZ6rWE+MsmldxM2scnRs5pfx5cLdg+oTjIsN8D4L4Ox5C52jiP68EnMOYxbhPs79XEbkp3bw/SjsX1GPdmFBR+pFWryItOO1hNrhnuablCPhn2WgxwdUdULReUI3JmM0rOucT+eIIrcgNlQlOiGN4+zbSgGEz3l5Oh7+6LvISvstvvvNSjBN/2cXJFWDvqHBxsyutP4qTFcbPcWKq5cvD2aKcHJdkVMWdLI2Tptwh9J0svYObqm9oNO1i7QzcJoOjnZ5rLoRf3h1yv0IdASPFobf);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FBF4E9;strokeColor=#705635;fontFamily=Noto Sans CJK SC;fontSize=11;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="212" y="17" width="42" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="restart" value="Production lead restarts&lt;br&gt;production and records&lt;br&gt;the actual restart time" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="997" y="2124" width="266" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="restart-act" value="Restart" parent="restart" vertex="1" style="shape=stencil(vVjbcqJAEP0a3pkr8LiV3X3eX6AEIxsjLuJG/z7AMGgfZHCIpiplnOHQ3dOnb2MgXg6bdJ8HPNyl73kgfgac/6nK7Liqi3LXbH+U1Vuz134zT+PYLDdmGWmzTA/7fFWbvXVxyjOzfair8i3/KLK6xxe7TV4VdftU/ArCHw3m8ide1mWVv1blcZfdeGxB22KX/y2L1rzuXyfYvNQpDfjv9m0DXKX7Zqv9nIBNKNmnrcmtlPfyf+ugkxHAuHn73C/FDZ0XtAi/go7nDb32yZUgaiRnTrU8oWgO6H/HNGvRrH/em3WG9Yn36/6QZ06f33MMUMWkW9VAhl0nYPpqWx7y643my4XZdbHdmghdHA4xZUw6Hc2c0eDlGEYdI4CCkPoFww6kDXF3W5pAL3vYDXGpvNIB0NqJjt3gp0eCJPojTCJqrCZgiWED/ERAD/DDFOXH0rkgrmzuT+Z2DKpmGGT0nB6GQYmKiCDl9i6gR1w8PRYovUr5WDtCE+PuNKxqm/EUDaqvkn1HVz2HG2L7oP4B7hDUH9rtD0BHGGJUdpT4yAb0SPYSX0+d2vrVBr87VTTtDSJyFzvuQnskFghSbiMjWpEVtluKBgeM0E9PQz8G4HAz6C8wAAHspXaOgUcGsKYtDar3KIATLzScWt7vPrcgd95oOiVIdwBHED/qfiOxg1tJjDYw21c19NVRHoI8DfOfbRpWngJ5cnGBkLR3CKyvOEom1DCcVSTMkoIt9qnEy0ECqrRT1Sg0YFb59qGB02gbjVY4quFUGNLjD03frhenmKADykxmSzjGzGw7sMSo2QOLyfJjgCqFlyYNqnC4dVcH64fblcfHMAFUKqQSbtQzRQ4CacTXw28+UCLc9zQJdx/MSp8O1qEnfjPqnplft662PwE=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="record" value="Technician logs downtime&lt;br&gt;and parts actually used" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="624" y="2124" width="293" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="record-act" value="Log" parent="record" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="record-complete" value="Downtime and&lt;br&gt;parts usage&lt;br&gt;both recorded?" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="354" y="2115" width="223" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="close" value="Technician closes&lt;br&gt;work order T-017" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=16;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="60" y="2124" width="232" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="close-act" value="Close" parent="close" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="done" value="End" parent="1" vertex="1" style="shape=stencil(lZTRboQgEEW/htcGQVn2sdnqfxjFlZYFA7a7/fsC00SlCVuenLkcxhm4iujFzf0iEMG6vwlE3xAhndTSzV5y8qp97qM7rHAO6QwpqyHt3SKGFbRJPsQIslut+RB3Oa6/vNSzsHINq7RF9DIZK67WfOoRciW1eDfSvxPHR9wE67EgIh2ASx9KhuhmvkLzD2ADEsBvSOtkW6i/wYwXwJwe4OpcQtdNSSMMZ+lkxid0U9JIk59xUMaJveCD7SYmqRTc+B4BZTDKWC/DM1ZHhHZde2rTY9+bxvtuM0/1Uv3XBeQwB88fPiuAT+cDTNKOsnRNSxppWN4FpIQuauTJjHkX/HWAD9Lv3Evw1/EZfo0w/gE=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#B42C38;strokeColor=#85242F;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=0;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;">
+          <mxGeometry x="139" y="2310" width="74" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="done-result" value="T-017 closed. M-07 remains in service." parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#507078;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="-6" y="2362" width="364" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="s26" parent="1" source="quality-result" target="issue-permit" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2081" y="1665"/>
+              <mxPoint x="2081" y="2086"/>
+              <mxPoint x="1860" y="2086"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s26-label" value="First article passes" parent="s26" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0.73" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s27" parent="1" source="issue-permit" target="permit" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s28" parent="1" source="permit" target="restart" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#2B5362;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s28-label" value="Signed permit" parent="s28" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s29" parent="1" source="restart" target="record" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#2B5362;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s29-label" value="Order back" parent="s29" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=12;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s30" parent="1" source="record" target="record-complete" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s31" parent="1" source="record-complete" target="close" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="s31-label" value="Complete" parent="s31" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s32" parent="1" source="record-complete" target="record" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="465.5" y="2299"/>
+              <mxPoint x="770.5" y="2299"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s32-label" value="Either record missing: keep order open" parent="s32" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=12;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=none;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-20"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s33" parent="1" source="close" target="done" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="evidence-title" value="T-017  ·  Work Order Records" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="56" y="2460" width="1310" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-material" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="59" y="2506" width="646" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-title-material" value="Spare Parts Issue" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="75" y="2514" width="615" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-text-material" value="Request: 1 B-04 bearing.&lt;br&gt;The technician signs for the bearing and the stock issue note together." parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="75" y="2541" width="615" height="53" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-operation" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="745" y="2506" width="646" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-title-operation" value="Restart Record" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="761" y="2514" width="615" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-text-operation" value="08:20 protective stop. 09:05 restart under permit.&lt;br&gt;09:05 − 08:20 = 45 minutes, logged on T-017." parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="761" y="2541" width="615" height="53" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-settle" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="1441" y="2506" width="646" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-title-settle" value="Maintenance Work Order" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1457" y="2514" width="615" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="evidence-text-settle" value="Actual usage confirmed: 1 B-04 bearing.&lt;br&gt;Close T-017 once downtime and actual usage are both logged." parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1457" y="2541" width="615" height="53" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

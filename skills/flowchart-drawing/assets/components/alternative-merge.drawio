@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net"><diagram name="任一路完成后合并" id="alternate-merge"><mxGraphModel grid="1" gridSize="10" page="0"><root><mxCell id="0" /><mxCell id="1" parent="0" /><mxCell id="merge" parent="1" style="shape=stencil(tVTRboMwDPwaXhEkHbDHinX/kdFQvIUkCqHd/n4GwwpdC+u0SQji88V3IZYDnjeVsDJgkRa1DPhTwNhWeem08HDscCt81eC3lu6AMcPliXgZo7CicJNSKBorC0/YUTgQL2rY13hn3uQJ9n7YArqSDnyX5bsg2iLn/PC8MFpjKTC6uZKfsLCwAI11oncqHIVsMPcxABRZlKslHm+Gno+uZNlVAW1bT7mAPd+tnWa/0XZwqP5A/GGmHf9M27R+RZTniC9fCM9L4+TBmVbvF2wr0PLVgMao/9Dh+01TfSIWwiLUvW/Qboh0XUtVatO38fB/4iyMNtduZ6a6xM8W+Zt4RmbJutnR8txowsPH5A6j3/n/ZnSx0DgFvmRxcb4MmgCrtyeVAttMRHh60deMjcAwjNLZLLo0UYJSK9q90xsN3OdoUE7gTw==);html=1;container=0;fillColor=#347461;strokeColor=#347461;strokeWidth=2.8;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183F49;" value="" vertex="1">
+          <mxGeometry height="47" width="82" x="190" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="left" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;endSize=7;strokeWidth=2.1;fontFamily=Noto Sans CJK SC;strokeColor=#2B5362;exitX=1;exitY=0.5;entryX=0.22;entryY=0;exitPerimeter=0;entryPerimeter=0;html=1;fontSize=14;fontColor=#21434D;" target="merge" value="一路完成">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="72" y="55" as="sourcePoint" /><Array as="points"><mxPoint x="208.04" y="55" /></Array><mxPoint x="0" y="-15" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="right" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;endSize=7;strokeWidth=2.1;fontFamily=Noto Sans CJK SC;strokeColor=#2B5362;exitX=1;exitY=0.5;entryX=0.78;entryY=0;exitPerimeter=0;entryPerimeter=0;html=1;fontSize=14;fontColor=#21434D;" target="merge" value="另一路完成">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="55" as="sourcePoint" /><Array as="points"><mxPoint x="253.96" y="55" /></Array><mxPoint x="0" y="-15" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="next" edge="1" parent="1" source="merge" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;endSize=7;strokeWidth=2.1;fontFamily=Noto Sans CJK SC;strokeColor=#2B5362;exitPerimeter=0;entryPerimeter=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;fontColor=#21434D;" value="同一后续步骤">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="231" y="280" as="targetPoint" /><mxPoint x="64" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+        </root></mxGraphModel></diagram></mxfile>

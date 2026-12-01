@@ -1,0 +1,108 @@
+<mxfile host="localhost">
+  <diagram id="first-piece-tutorial-v143" name="首件检验与返工">
+    <mxGraphModel dx="1133" dy="865" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1150" pageHeight="720" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mainarea" parent="1" style="rounded=0;strokeColor=none;fillColor=#EEF6F3;connectable=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="594" width="560" x="20" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="repairarea" parent="1" style="rounded=0;strokeColor=none;fillColor=#F9F2E9;connectable=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="594" width="530" x="600" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=31;fontColor=#274E5E;fontStyle=1;" value="首件检验与返工" vertex="1">
+          <mxGeometry height="47" width="800" x="25" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#385A65;fontStyle=0;" value="练习工单 A17　｜　跟踪同一件首件，直到允许本工单开工。" vertex="1">
+          <mxGeometry height="28" width="950" x="26" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="mainphase" parent="1" style="shape=singleArrow;arrowWidth=1;arrowSize=0.06;html=0;align=left;spacingLeft=12;strokeColor=none;fillColor=#CADFD9;fontColor=#214B48;fontStyle=1;fontFamily=Noto Sans CJK SC;fontSize=17;" value="01　首件检验与放行" vertex="1">
+          <mxGeometry height="40" width="330" x="32" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="branch" parent="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#95572D;fontStyle=1;" value="返工复检（轴径超差）" vertex="1">
+          <mxGeometry height="38" width="465" x="618" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="shape=stencil(pVRbcoQgEDwN/zxWK/lMbZIL5ASUYiRxxUU2urcPOKzWYDSbyo/SMw3dM8VAxLGvZacIp608KSKeCedvTlrnI9JaM3jslwNkGM0B14DzA0DZd6pwEKv0qEoI986aTzXo0kW+bmtltQtZ8ULEsTJWvVtzaUvAjW5VITu/NXynLZCdjiP8daF9GN362PTbJHYyKIfVyXyFIkfgRtvXWFX+w/lb5MNDQvaLRQYqvscCy7AHseshp/9gZwn5fJFlILOEHTEHOPKYjlpXjtqxIc0o1hZ0X5xRgdVFIr8cGANi38BsFxd3b/F5Wn2inj3+qfNsv1nZPjvtFcdeb/y5VRx7XV3VRJ0j9dUU/KJ+u4OzeobVV3e0aEyPRgNNTqWbZj09fpG+ET4ET5ZH9Gki028=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#307957;strokeColor=#235E45;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=9;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;" value="开始" vertex="1">
+          <mxGeometry height="38" width="70" x="48" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="trigger" parent="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;fontStyle=0;" value="首件送检" vertex="1">
+          <mxGeometry height="24" width="105" x="31" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="measure" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.5;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;fontFamily=Noto Sans CJK SC;fontColor=#254853;html=1;fontSize=16;fontStyle=1;spacingLeft=46;spacingRight=46;" value="检验员测量首件轴径&lt;br&gt;并记录读数" vertex="1">
+          <mxGeometry height="78" width="244" x="244" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="measure-left" parent="measure" style="shape=stencil(pZbbboMwDIafJveQhNPlxLr3QCWMaBRQYGv39oMGBDbUNKvUi8T55EP8x5SJtCuzVjHu1dlFMfHOOE+zSrfKDKvBfLU234vtvrT7MLTbrGvVube2Qt9Ubs1db5ovddV5P/G6LpXR/XgqTsx7G5jlJ9KiMerTNN91vnM8Q202ejsNq0vzM6Z8s74jG/N3ytS3W8Y/LFzpegX7EtDCBfZDmvZ8Ct+taq6N9sQPAgcv0DIiaQ7pQP63JuwoJsOGEPYc4E2XzlXTqbVhWCxaKnRVWbkelPVYgCKGCQRktoiWJCyRAmlxYzp4vlmwIsmhouhmIVomtKLgez0QAqbp6xJO2kb0pkpaOE+KxozzcSkHSYWDKSt8MGQ5lv2eVnEEIWCECESYXU4RcKdefAghvNCDeYlozhGNpjx38Y3ozU0i34mT74TK2+GVxQeDC4ZF9EFJiXDxjehNK1yEf6cffNDvZ/Yfx8r8Bw==);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F3ED;strokeColor=#23594B;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="测量" vertex="1">
+          <mxGeometry height="20.8" width="34" x="9" y="20.1" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.5;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;fontSize=15;fontStyle=1;spacingLeft=27;spacingRight=27;" value="轴径符合公差？" vertex="1">
+          <mxGeometry height="92" width="192" x="270" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="release" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.5;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;fontFamily=Noto Sans CJK SC;fontColor=#254853;html=1;fontSize=16;fontStyle=1;spacingLeft=46;spacingRight=46;" value="质量主管签发&lt;br&gt;首件放行单" vertex="1">
+          <mxGeometry height="78" width="244" x="244" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="release-left" parent="release" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="审批" vertex="1">
+          <mxGeometry height="24.7" width="34" x="9" y="18.1" as="geometry" />
+        </mxCell>
+        <mxCell id="hold" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.5;strokeColor=#A7602F;fillColor=#FFFFFF;fontColor=#254853;fontFamily=Noto Sans CJK SC;fontColor=#254853;html=1;fontSize=16;fontStyle=1;spacingLeft=46;spacingRight=46;" value="检验员隔离超差首件&lt;br&gt;并转交机加工员" vertex="1">
+          <mxGeometry height="78" width="244" x="737" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-right" parent="hold" style="shape=stencil(zVbLcoMgFP0athkDGswytcmy/+AoibQEHDCP/n0R4ihEMY9NZzIxFw73cc7lGoAyVeU1ATDi+ZEA9Akg/BK8EHwv5JHyg96ppShPRaN3tHGxmPXKmpU18c3MVU000qzt6ZWUdlk1UvyQCy2bG57yikhqXKItiDYa039QpmOTgxQnXo5sdyBGOfkWlGvLPIxje8gEBXDXnrbAIq/1Uvs9AZsIUudtyq2Xozi3NF2tg9Qe/rUWXI6E7MHx0kGnQTBGz7j20Al8JpHVKohOw64LJhQZLugfPV17ypiVfZZjlZ8dP+3RQjAhW8XM0yQAINqhbPuReXn8d4k81yh5m0eUSaIafUdebt+5nMJt46OdhF8U3R4bl32D4hRFXtDhTNFjqZ8t6MH+gJ6KYc29dpphDEIXvQ6iu9pu6BiHfWP3Xvr1BtV4vHWeuJV4G2d+hYQxWqtB2t2w6YqMnPdJJ0blmk70N2qZ6hW48FWf6haMF4lbQLgD7vB383NGpzsCsUtgkjgEuvyN0TfJkkll4pVr9uxfhMHyHw==);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="超差首件" vertex="1">
+          <mxGeometry height="26.9" width="34" x="201" y="17.1" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-left" parent="hold" style="shape=stencil(zVfbcpswEP0a3tGNy2ONwy/0mTFyTeMgF0ji/H0BSbZ3HS2h06Sd8RhWOmjF7lmdJRJFf6hOOuJxWz3pSGwjzr+b7nEcOFRtbV50N46M1qudY7G09sHaaWLNqj/p3WDH9s1Z13a4HzrzqF+benD4pj3orhmmWfEQxd9GzPUnir3p9I/OPLf1O9MedGxa/dM07WjNl3lh+9DsNOLl9LQF7qrTODT9B2ABJ331om/X2jfH484cTTetNl/n9SIuyvQhKQrk+lRNbzzdPZl5obOLn7DAN2fyd7Z8RXMF0BkC/3qu6gnM7LRgDu1sl5ozd9Pu8TdnM0b6VnCnHKORc5VC59i7YtA7z0nvIoXe6Thd3tyZMYlmikbvjqYHuR9vrvmciGBpfQvpdD+M3P2LtNpsttlWfJBWq1iFOEgngmVrQguzJuR/GdmyLIsShygYWbmGiCpfg05QbOmCRGiFuYFKQtLo9akIxD0UOBwKersIvRSKlEbDnUh0Oih6JwmNJteWq+hxhwY5+JJSWKVdkICcPgoEh2cSFi+IlhB9VzhIbaRPklcbBdXmspxXG9o70g+vXSFVhqW1wFWGuIqj9m+OwDV5zxHH6VhmMJMSawDKZIoy6TPnM5nGMJNyoXphhSmao4rR6AXWefwZ7c3vVeF3J1knsRAj7xxHKoPeL+L7Me8S8jLBnMf9HW4uc+hdoe4yWWAJ7MESuoZyTqP/pK8IsV3Cnd1FEXMC9b0KZeXSRqM4hZQNqo/CWflyhcj5pixwXYRil0FOLdRqDvVkQTtZjEhANxTo0PIdw6e2ovMigU/Yec5+a98M/wY=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F3F5EA;strokeColor=#365953;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="转交" vertex="1">
+          <mxGeometry height="24.8" width="34" x="9" y="18.1" as="geometry" />
+        </mxCell>
+        <mxCell id="rework" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=14;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.5;strokeColor=#A7602F;fillColor=#FFFFFF;fontColor=#254853;fontFamily=Noto Sans CJK SC;fontColor=#254853;html=1;fontSize=16;fontStyle=1;spacingLeft=46;spacingRight=46;" value="机加工员按返工单&lt;br&gt;修整超差首件" vertex="1">
+          <mxGeometry height="78" width="244" x="737" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="rework-left" parent="rework" style="shape=stencil(vVbbcoIwEP0aXjuQcNFHR+0H9A8yEGsqEhqw6t83FxB2LUFeOuMIu3uymz2bHA3otjmymgckrNiZB3QXEPLBr1KdtEvWXLFWyEo7tXl14Sgkzj46O4udyZqa563zHcSNF87dtEqe+FUUbYcX1ZEr0Zoo3QfhRmOGD90epOKfSl6q4o9wDypFxb+k0BsL7cMmdots0YC8m9UOmLNau8z3BGyiSMN++DjXuBPNxtARfUtQ2ZqZmHk7S5vk5pCrlQPenRmHaN33hRUGHSF4Z0fU2Tfi7LSreycwDtofqlNY/QkN9xqnAJ36U2f+1BCNUhNMg34ZGHS0j8OKN60+JbMDnJpCROAUVv7WYv/MIDrJluRG6DRaspN07UWjLp9y56Vs+CTrB1GWmPn/pDnxn7c5muFOluXGNOPc3tP5opYYenNZSmWUyT5trYDQzX5Ht+RFPaFrSEPmJw1eOzqjPg94rz5rpD69nJCJawyrp/A4zAhKCgdM/TcjgyMjWI9RZxnqrBfGR2cUdkb9RzeGe01if/U4gtV7nvvqj6F2doJ5XX5z5zXTJpn47bUx9z9h5P4F);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F3ED;strokeColor=#23594B;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="返工" vertex="1">
+          <mxGeometry height="24.7" width="34" x="9" y="18.1" as="geometry" />
+        </mxCell>
+        <mxCell id="rework-right" parent="rework" style="shape=stencil(zVbLcoMgFP0athkDGswytcmy/+AoibQEHDCP/n0R4ihEMY9NZzIxFw73cc7lGoAyVeU1ATDi+ZEA9Akg/BK8EHwv5JHyg96ppShPRaN3tHGxmPXKmpU18c3MVU000qzt6ZWUdlk1UvyQCy2bG57yikhqXKItiDYa039QpmOTgxQnXo5sdyBGOfkWlGvLPIxje8gEBXDXnrbAIq/1Uvs9AZsIUudtyq2Xozi3NF2tg9Qe/rUWXI6E7MHx0kGnQTBGz7j20Al8JpHVKohOw64LJhQZLugfPV17ypiVfZZjlZ8dP+3RQjAhW8XM0yQAINqhbPuReXn8d4k81yh5m0eUSaIafUdebt+5nMJt46OdhF8U3R4bl32D4hRFXtDhTNFjqZ8t6MH+gJ6KYc29dpphDEIXvQ6iu9pu6BiHfWP3Xvr1BtV4vHWeuJV4G2d+hYQxWqtB2t2w6YqMnPdJJ0blmk70N2qZ6hW48FWf6haMF4lbQLgD7vB383NGpzsCsUtgkjgEuvyN0TfJkkll4pVr9uxfhMHyHw==);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;;fontFamily=Noto Sans CJK SC;fontSize=11;fontColor=#254853;html=1;whiteSpace=nowrap;verticalLabelPosition=bottom;verticalAlign=top;align=center;spacing=1;" value="超差首件" vertex="1">
+          <mxGeometry height="26.9" width="34" x="201" y="17.1" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="shape=stencil(lZTRboQgEEW/htcGQVn2sdnqfxjFlZYFA7a7/fsC00SlCVuenLkcxhm4iujFzf0iEMG6vwlE3xAhndTSzV5y8qp97qM7rHAO6QwpqyHt3SKGFbRJPsQIslut+RB3Oa6/vNSzsHINq7RF9DIZK67WfOoRciW1eDfSvxPHR9wE67EgIh2ASx9KhuhmvkLzD2ADEsBvSOtkW6i/wYwXwJwe4OpcQtdNSSMMZ+lkxid0U9JIk59xUMaJveCD7SYmqRTc+B4BZTDKWC/DM1ZHhHZde2rTY9+bxvtuM0/1Uv3XBeQwB88fPiuAT+cDTNKOsnRNSxppWN4FpIQuauTJjHkX/HWAD9Lv3Evw1/EZfo0w/gE=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#B42C38;strokeColor=#85242F;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=0;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;" value="结束" vertex="1">
+          <mxGeometry height="40" width="68" x="332" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="outcome" parent="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#1D6558;fontStyle=0;" value="本工单可开工" vertex="1">
+          <mxGeometry height="26" width="175" x="280" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="arrival" edge="1" parent="1" source="start" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#1D6558;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;labelBackgroundColor=#FFFFFF;" target="measure" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="result" edge="1" parent="1" source="measure" style="edgeStyle=none;rounded=0;html=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#1D6558;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;labelBackgroundColor=#FFFFFF;" target="decision" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pass" edge="1" parent="1" source="decision" style="edgeStyle=none;rounded=0;html=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#1D6558;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;labelBackgroundColor=#FFFFFF;" target="release" value="合格">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="authorized" edge="1" parent="1" source="release" style="edgeStyle=none;rounded=0;html=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#1D6558;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;labelBackgroundColor=#FFFFFF;" target="end" value="已签发">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ng" edge="1" parent="1" source="decision" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#1D6558;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#1D6558;labelBackgroundColor=#FFFFFF;" target="hold" value="超差">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="handoff" edge="1" parent="1" source="hold" style="edgeStyle=none;rounded=0;html=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#95572D;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#95572D;labelBackgroundColor=#FFFFFF;" target="rework" value="超差首件、返工单">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="77" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="return" edge="1" parent="1" source="rework" style="edgeStyle=none;rounded=0;html=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#95572D;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#95572D;labelBackgroundColor=#FFFFFF;" target="measure" value="修整后的首件、返工记录">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

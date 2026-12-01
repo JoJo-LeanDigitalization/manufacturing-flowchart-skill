@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manufacturing Flowchart Drawing"
+  short_description: "Draw, redraw, and review editable manufacturing flowcharts"
+  default_prompt: "Use $flowchart-drawing-en to draw or review this business material. First identify the object to track and its completion conditions."

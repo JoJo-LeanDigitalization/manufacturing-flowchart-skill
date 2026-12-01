@@ -1,0 +1,590 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="orders-v16-redraw" name="分批履约与整单结算">
+    <mxGraphModel grid="1" gridSize="10" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="base" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="100" width="1844" height="1704" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-one-bg" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="100" width="1844" height="423" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-one" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="523" width="1844" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-two-bg" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="531" width="1844" height="456" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-two" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="987" width="1844" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-three-bg" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="995" width="1844" height="465" as="geometry" />
+        </mxCell>
+        <mxCell id="gap-three" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="1460" width="1844" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-bg" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EDF4F1;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="28" y="1468" width="1844" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-region" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#F8EFE6;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="530" y="327" width="1180" height="147" as="geometry" />
+        </mxCell>
+        <mxCell id="doc-title" value="分批履约与整单结算" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=35;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="51" y="16" width="1280" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="doc-subtitle" value="订单 SO-2608　｜　传动箱盖板 100 件 × 200 元　｜　凌川传动厂 · 教学案例" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#507078;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="53" y="66" width="1700" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-one" value="01　接单评审与信用放行" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=19;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="120" width="332" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-two" value="02　分批出库、签收与开票" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=19;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="552" width="353" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-three" value="03　逐笔核销与整单关闭" parent="1" vertex="1" style="shape=singleArrow;direction=east;arrowWidth=1;arrowSize=0.06;strokeColor=none;fillColor=#225344;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=19;whiteSpace=wrap;html=1;flowchartTitle=stage;" connectable="0">
+          <mxGeometry x="56" y="1016" width="355" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="开始" parent="1" vertex="1" style="shape=stencil(pVRbcoQgEDwN/zxWK/lMbZIL5ASUYiRxxUU2urcPOKzWYDSbyo/SMw3dM8VAxLGvZacIp608KSKeCedvTlrnI9JaM3jslwNkGM0B14DzA0DZd6pwEKv0qEoI986aTzXo0kW+bmtltQtZ8ULEsTJWvVtzaUvAjW5VITu/NXynLZCdjiP8daF9GN362PTbJHYyKIfVyXyFIkfgRtvXWFX+w/lb5MNDQvaLRQYqvscCy7AHseshp/9gZwn5fJFlILOEHTEHOPKYjlpXjtqxIc0o1hZ0X5xRgdVFIr8cGANi38BsFxd3b/F5Wn2inj3+qfNsv1nZPjvtFcdeb/y5VRx7XV3VRJ0j9dUU/KJ+u4OzeobVV3e0aEyPRgNNTqWbZj09fpG+ET4ET5ZH9Gki028=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#307957;strokeColor=#235E45;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=9;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;">
+          <mxGeometry x="66" y="223" width="74" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="start-caption" value="收到客户订单 PO-86" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#507078;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="55" y="274" width="136" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="create" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="164" y="187.5" width="288" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="create-title" value="订单与财务系统 ERP" parent="create" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="260" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="create-manual" value="销售依据 PO-86 建立&lt;br&gt;SO-2608 并提交评审" parent="create" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="256" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="create-manual-act" value="建单" parent="create-manual" vertex="1" style="shape=stencil(rVZZcsMgDD0N/zF4y2fqpBfoCRibNLTEuMZZevuyOE1EAlM6mckES3pI4knCRqRROzowhBc93TNE1gjjNyqY0qtWnpymrp24c2KZO5GqgbWT0235mXVOraZRfrIT76YZz/sdG/lkrGSDFiuNuf5Is5Ujex/loe8emC8gwXv2IXmvJbtYx26TDYrwq9ntgC0dtMr8B2CBIAM1KRsve3k0pJydg8pt/p6P/yDiFUvyBHBeAHBWpaCLIoqu4uBWSMVuFfrhev4tF8LV8d+kJRHhgdOIuEPDRDLo2zzHMsli6IccXJiIh62jYXERR4Pq/LEyTAg+qJsg5RLytgRTnmEw5ZnP0xN6oiSwKeOl8NC530JfB9oZdObBZ5nMlJ7xPBAXO4Y9F5ofOEAeOtoIXmJ14SVWwsR+7ThwUJhYXcRJfNpkK3oEfszWVgo5msvVrjYBhMnqZY0bP49QE2A4GGSZMuuJ6ITp9XpvAXsv3iv+zZx06+fxI3l03aHTy02akalJv3WDzFgngfeytbmvhhv1Dw==);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F3ED;strokeColor=#23594B;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="plan" value="计划员核对两批可用日&lt;br&gt;与客户要求的交期" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="491" y="204" width="253" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-act" value="核对" parent="plan" vertex="1" style="aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F2F6;strokeColor=#244F63;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=stencil(rVTbboMwDP2avIeE2x6nrpP2GaiEEi1NGKEr/fsGTEoctVSaJvHgY5/Yh/gA4TvbVp0gjOrqJAj/IIx9aduJwyCNdmkltHU5F12gWlKALcAiB1jNZyDXyFHUkLZDb77FRdbDwpe6Fb0cpirfE/ruOOvDd43pxbE3Z10/KHtSV03d9i46md9J+wi90wKGXhe4SCPsE9hK6oCdpZhNN9kFR+zsDbEfCvVyf85VPTVK8I1dF5wzwCOLJi04z7aFUSQsL/8szB/1wnznMRJyF1ZEwg7KWBEmXLDuqpFKgR1eyHOeDFzjjLe6h0cThVKys8Ft5HhLyLkZQ8718N7sPwSmUc9nVk1KJJQnmztmmJ1us1N8CSxmo628eOGZ/eSjnGvw+wjSNw==);labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="18" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="promise" value="能承诺&lt;br&gt;两批交期？" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="798" y="194" width="222" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="1066" y="187.5" width="290" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="confirm-title" value="订单与财务系统 ERP" parent="confirm" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="262" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="confirm-manual" value="销售确认订单&lt;br&gt;并承诺两批交期" parent="confirm" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="258" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="confirm-manual-act" value="确认" parent="confirm-manual" vertex="1" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="credit" value="客户信用超限？" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="1448" y="194" width="224" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" value="销售通知客户拒接&lt;br&gt;并关闭销售订单" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#AA4717;strokeWidth=2.5;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="185" y="355" width="280" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="reject-act" value="处理" parent="reject" vertex="1" style="shape=stencil(nVXbboMwDP2avE6QcOtj13b/EdFQslKCEnrZvn65gKgjSOmkqhDn2D45tgMiO1XTjiEctfTCENkjjPes5IqLVhsv9Mzbk7bp97vbLQq3rN0yS9ySqo6VvbNV/MGOzqx6Kc7szo/9gOdtzSTvzS45oGirMdOP7Coh2UmKa3uc2R5BDW/Zt+CGoH3YwM7JJkX4y3g7YEk7bTL/C7CFJBYozZlw9HC+ufP7AatBlgTKkkaDLLJU/HcQNo48fhVvGqfQazqASZwAKnEGuGwAlY2XdGXCjpqSGYeLuLEp9RhvSI2jj3RG9QmfpK/wwfikCEfHIfTs0cYDwrSeoiQPpo0LgB5ZLKAxlID4aP0yqb2yPIre2HMM00qlaIQ0zW6fNhfCZLvd7T8Pa1p+qeSeyGn8TsGTMDqD5Y7DuudwBHG6vtwwUEogSX9IykYooC+o0dzcmhFVvb6+/i9zBjn5t4V3AtiwiT8nMHYG0TjcsLk3VT6TdxrWoheudbvnPkBP5j8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F3ED;strokeColor=#23594B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="reject-end" value="结束" parent="1" vertex="1" style="shape=stencil(lZTRboQgEEW/htcGQVn2sdnqfxjFlZYFA7a7/fsC00SlCVuenLkcxhm4iujFzf0iEMG6vwlE3xAhndTSzV5y8qp97qM7rHAO6QwpqyHt3SKGFbRJPsQIslut+RB3Oa6/vNSzsHINq7RF9DIZK67WfOoRciW1eDfSvxPHR9wE67EgIh2ASx9KhuhmvkLzD2ADEsBvSOtkW6i/wYwXwJwe4OpcQtdNSSMMZ+lkxid0U9JIk59xUMaJveCD7SYmqRTc+B4BZTDKWC/DM1ZHhHZde2rTY9+bxvtuM0/1Uv3XBeQwB88fPiuAT+cDTNKOsnRNSxppWN4FpIQuauTJjHkX/HWAD9Lv3Evw1/EZfo0w/gE=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#B42C38;strokeColor=#85242F;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=0;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;">
+          <mxGeometry x="62" y="377" width="74" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="reject-result" value="本单已拒接关闭" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=13;fontColor=#507078;fontStyle=0;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="34" y="428" width="138" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="freeze" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="1409" y="347" width="302" height="114" as="geometry" />
+</mxCell>
+        <mxCell id="freeze-title" value="订单与财务系统 ERP" parent="freeze" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="274" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="freeze-manual" value="财务登记本单&lt;br&gt;出库冻结" parent="freeze" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#AA4717;strokeWidth=2.5;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="34" width="270" height="64" as="geometry" />
+</mxCell>
+        <mxCell id="freeze-manual-act" value="登记" parent="freeze-manual" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="8" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="frozen" value="本单出库冻结&lt;br&gt;禁止发运" parent="1" vertex="1" style="shape=rectangle;rounded=0;aspect=fixed;perimeter=rectanglePerimeter;html=1;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=16;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeWidth=1.8;strokeColor=#2B5362;fillColor=#CDEFFC;fontColor=#183D49;fontFamily=Noto Sans CJK SC;spacing=0;">
+          <mxGeometry x="1213" y="343" width="122" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="approve" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="840" y="347" width="324" height="114" as="geometry" />
+</mxCell>
+        <mxCell id="approve-title" value="订单与财务系统 ERP" parent="approve" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="296" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="approve-manual" value="信用经理签批&lt;br&gt;本单例外授权" parent="approve" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#AA4717;strokeWidth=2.5;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=64;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="34" width="292" height="64" as="geometry" />
+</mxCell>
+        <mxCell id="approve-manual-act" value="签批" parent="approve-manual" vertex="1" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="8" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="approve-manual-obj" value="CR-08" parent="approve-manual" vertex="1" style="aspect=fixed;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=mxgraph.flowchart.document2;size=0.25;strokeWidth=2.4;strokeColor=#735838;fillColor=#FAF0D9;labelPosition=center;" connectable="0">
+          <mxGeometry x="234" y="8" width="40" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="unfreeze" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="540" y="347" width="268" height="114" as="geometry" />
+</mxCell>
+        <mxCell id="unfreeze-title" value="订单与财务系统 ERP" parent="unfreeze" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="240" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="unfreeze-manual" value="财务查验 CR-08&lt;br&gt;解除本单出库冻结" parent="unfreeze" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#AA4717;strokeWidth=2.5;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="34" width="236" height="64" as="geometry" />
+</mxCell>
+        <mxCell id="unfreeze-manual-act" value="解冻" parent="unfreeze-manual" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="8" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="credit-branch-title" value="授信例外（本单信用超限）" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#895022;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="550" y="332" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="batch" value="计划员分批核对&lt;br&gt;A、B 批可用量" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1550" y="629" width="224" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="batch-act" value="分批" parent="batch" vertex="1" style="shape=stencil(nVTbboMwDP2avDcJhfI4sVbaZ6ASRlQaUMh6+fuFuozaJbRM4iGxT86xnROYzLoqbxUTK5MfFZOfTIgvc1LGNfbqozbfH3zIr86QTAVsK9gm923etWrvIFbqiyog3DnbHNRZF+6O16ZSVrs+K7ds9eEx4yezsrHq2zY/pphID6BHUl/XSC5BlIndzOk27+Fbvzo2p77xCxxew+Er7CJEJbNamyA2TgkYE2+SBcwETKgnWxoam2tHLlJ9Qs9Rx2JRQxTtF+ONwM2+vMKgAcTracnM9kb9q48LVB+PkNtFgtzeU6DqS13XtGiqEOEJpEhAciywfkPgvb6InyWW3SBZTh28QDb0nohN+LwDCfpp0Jg7FlMjDVATMI//+6SGZ0FGGpClaFrkEuPf0IF/4y0HP/GH8C8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="21" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="available" value="本批数量&lt;br&gt;已齐可发？" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="1294" y="625" width="197" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="ship" value="仓库发运本批&lt;br&gt;随货交出库单" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="1028" y="630" width="205" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="ship-act" value="发运" parent="ship" vertex="1" style="shape=stencil(pZTvcoMgDMCfhu81Uasfd9265+AUJ5sFT+zavn3BbLPYSs955ylJfvlDDDDcmZq3gsFG8YNg+MoA3rUujdVIY47WAnZ5IkuekliTmGYkctOKoiddJc+iJLXpO/0lTrLsf3ipatHJ3lnxjW1eLDM+uKt0Jz46fVTlA/Mv1EglPrVUVho+Q2ByGpIy2DtvAgveWpV7z2AzSVruSnZRDvrbNedMAWJyvpAE2YOUIwy5R+dBOFkUOolW0EmYzv4P39VRNNqIW4VdjL2tZNPQjDz9IZ2br7+skZ8WwRtSQG9IIZ0UtSDt3BxMC9gGmxRHYdqPPR2yOBgbn9Bew1fuGlMvV4zByra4gsbwrnO/o3F4SCexU1hCJ+G6Jz25o1efgMFj5mYcbHR/36iv);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="receive" value="客户签收盖板&lt;br&gt;出具签收单" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=64;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="699" y="630" width="244" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="receive-act" value="签收" parent="receive" vertex="1" style="aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=stencil(rZZRcsIgEIZPk9cOsEDMY6fqBXqCjEGlTRMbbdXbF0IcXWq2NK0PMUs+d39+FkwGT/ttuTOZYE35ZjKYZ0I8203jBtZt566Vqe2n6c5u3EXHQGgZwm0IlQ5hud+Z1SGMre3JVGF4f+jaV3O01WHgbbM1nT34p7DI4MlVMpuu/WiqENe2MS+t9SL6r/5H4blPuLxSq3LnIH+9z9yWduqvEuBBfOdWbd3POXz3XCYAuJppfUuvbV3fZxd6yRbzW3ZX+pL+7q399D6fBgHBm3OIOI9ndiV5gVA5TkKenDRCRTGOCo5QmBFZk5NS03c3V9e812F1/tFSwTBaTPQUKU1U+YvaEQryr7W5QAlzojRuOq6S0UF0gsrxbbTsPynbiM9wcT2uUxZTUSWI3TmbimIBU5s+6nog6gMn0EmtjNtJoiZ5/ygrj3I0W3YeYjnoPonh+cWcIYaCSAYMJwNNJxuKjSjLI2VRMgAqWWSxxo7AP+wFNS8e89Q/q5ypyzr/dFpK3A1F8qyAOFkVbgnOCOOVwsZHvmuGfacOdB2VJZZIRvMmjoHIIsmSUezm1L0t8YHBCakKL5H4897+xZqTjlK13U386ueGwgspLL4A);labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="receive-obj" value="纸质签收单" parent="receive" vertex="1" style="aspect=fixed;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=mxgraph.flowchart.document2;size=0.25;strokeWidth=2.4;strokeColor=#735838;fillColor=#FAF0D9;labelPosition=center;" connectable="0">
+          <mxGeometry x="186" y="20" width="40" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="proof" value="已收到本批&lt;br&gt;签收单？" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="447" y="625" width="184" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="invoice" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="92" y="615.5" width="286" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="invoice-title" value="订单与财务系统 ERP" parent="invoice" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="258" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="invoice-manual" value="应收会计依签收量&lt;br&gt;开票并登记应收" parent="invoice" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="254" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="invoice-manual-act" value="开票" parent="invoice-manual" vertex="1" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="wait-b" value="仓库等 B 批&lt;br&gt;40 件完工可用" parent="1" vertex="1" style="strokeWidth=1.9;html=1;shape=mxgraph.flowchart.delay;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#936900;fillColor=#FFE69A;flipH=1;fontFamily=Noto Sans CJK SC;fontColor=#183D49;spacing=0;">
+          <mxGeometry x="1370" y="807" width="268" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="wait-proof" value="应收会计等待&lt;br&gt;本批客户签收单" parent="1" vertex="1" style="strokeWidth=1.9;html=1;shape=mxgraph.flowchart.delay;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#936900;fillColor=#FFE69A;flipH=1;fontFamily=Noto Sans CJK SC;fontColor=#183D49;spacing=0;">
+          <mxGeometry x="510" y="807" width="244" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-note" value="每批独立办理。一批待完工或缺签收单时，另一批具备条件即可继续。" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="486" y="908" width="1130" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="settle" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="91" y="1097.5" width="297" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="settle-title" value="订单与财务系统 ERP" parent="settle" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="269" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="settle-manual" value="应收会计匹配银行回单&lt;br&gt;按批逐笔核销到账" parent="settle" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="265" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="settle-manual-act" value="核销" parent="settle-manual" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="494" y="1097.5" width="300" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="review-title" value="订单与财务系统 ERP" parent="review" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="272" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="review-manual" value="销售核对本单累计&lt;br&gt;签收数量和核销金额" parent="review" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="268" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="review-manual-act" value="核对" parent="review-manual" vertex="1" style="aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E8F2F6;strokeColor=#244F63;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=stencil(rVTbboMwDP2avIeE2x6nrpP2GaiEEi1NGKEr/fsGTEoctVSaJvHgY5/Yh/gA4TvbVp0gjOrqJAj/IIx9aduJwyCNdmkltHU5F12gWlKALcAiB1jNZyDXyFHUkLZDb77FRdbDwpe6Fb0cpirfE/ruOOvDd43pxbE3Z10/KHtSV03d9i46md9J+wi90wKGXhe4SCPsE9hK6oCdpZhNN9kFR+zsDbEfCvVyf85VPTVK8I1dF5wzwCOLJi04z7aFUSQsL/8szB/1wnznMRJyF1ZEwg7KWBEmXLDuqpFKgR1eyHOeDFzjjLe6h0cThVKys8Ft5HhLyLkZQ8718N7sPwSmUc9nVk1KJJQnmztmmJ1us1N8CSxmo628eOGZ/eSjnGvw+wjSNw==);labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="close-check" value="累计签收 100 件&lt;br&gt;且核销 20,000 元？" parent="1" vertex="1" style="strokeWidth=1.85;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;verticalLabelPosition=middle;labelPosition=center;align=center;verticalAlign=middle;fontSize=17;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontStyle=1;spacing=0;">
+          <mxGeometry x="894" y="1093" width="283" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="close" value="" parent="1" vertex="1" style="shape=stencil(nZTbboQgEIafhtuGQ13dy9ZtX6BPwCpbSRUM0LX26QuiWTEuDZt4wRyY+Wb4IyClbmjPAIaCdgyQE8D4Y9SGddY1cFHLwXrc2ccQht5uvJ0/e5PqnlXG+65UcXpumY9oo+QXG3ht5itcNExx46LkDcAX4EouHylbembtq/wWtbaOH3/n4GuNM0QRMsEiYMqQNwF+3+1QSSEsLJdC78RXWRadcmFuGDDAgE+Zt3s7T8cMUzNP0H6/EnqgUgroUnAMwB8A3VZC6aCktP740kl5kYp9KvfskVGnuHJCu7NIFAoDhcLI8SxWVWn+O6s92yzhwtvWa/bfzffUadpd6uSV3WU6bDq0XKyT0TGebg+3Rolku+ElKYQuAooiyoxxJDmh5zFLaIogimZv3gDmKbURSZ0o7WGm7Dsan2L+N7xy/wE=);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;">
+<mxGeometry x="1298" y="1097.5" width="274" height="117" as="geometry" />
+</mxCell>
+        <mxCell id="close-title" value="订单与财务系统 ERP" parent="close" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+<mxGeometry x="14" y="1" width="246" height="22" as="geometry" />
+</mxCell>
+        <mxCell id="close-manual" value="销售关闭订单&lt;br&gt;SO-2608" parent="close" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+<mxGeometry x="16" y="35" width="242" height="66" as="geometry" />
+</mxCell>
+        <mxCell id="close-manual-act" value="结单" parent="close-manual" vertex="1" style="shape=stencil(lVbbcoMgEP0aXzsKqMljG/UD+geOkobWiIO2Sfr15aKTsgKOLxGWw/FwdlkT4dN4qQcaobivrzTCRYTQO224aGWI9pN4yIAc3swSQWZ6MVNMzLQeB9pMJnZmd9qa8DgJ/kVvrJ1mPOsvVLBJreIywqczF/RD8O++VfP4VYY61tNPznq5XT/0PgPRnBGqzF4FbOpBhtSvB6YpjYyGd1wotH5qfIQwJulbFgPq/7rl0Z/6k5cjgJ5Z17mZK1LlZblWo0UKZReK7wY9m/qYPbYcx9hyHOWz46IZ2e+csMwhypwBvNuvtsjKY1EAHlslsVRmlsrcFokdgoCUoVamqsUr/6HPtyS2Gakj614whom0qbEFTqBImxqTMDpEvSTUQ71450PLwdMdZx4DBQoN8/lsa4BlbQs+BLEh3uSwg3gFDjGvij7EvAKDmttjxoZzQeYkD1OjMHq7MPwXvMxP6aFyNjr3hjxOESqdG5yFZ1scvOPwuoRTufSABQ0vObi3e3JJ4j0tYSFbhBCAbjo+Um++vE3Z69Kuc2+JA/0KdLck7Cm4p7DHbNelHNvfeh0yfz005g8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" connectable="0">
+          <mxGeometry x="16" y="9" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="close-end" value="结束" parent="1" vertex="1" style="shape=stencil(lZTRboQgEEW/htcGQVn2sdnqfxjFlZYFA7a7/fsC00SlCVuenLkcxhm4iujFzf0iEMG6vwlE3xAhndTSzV5y8qp97qM7rHAO6QwpqyHt3SKGFbRJPsQIslut+RB3Oa6/vNSzsHINq7RF9DIZK67WfOoRciW1eDfSvxPHR9wE67EgIh2ASx9KhuhmvkLzD2ADEsBvSOtkW6i/wYwXwJwe4OpcQtdNSSMMZ+lkxid0U9JIk59xUMaJveCD7SYmqRTc+B4BZTDKWC/DM1ZHhHZde2rTY9+bxvtuM0/1Uv3XBeQwB88fPiuAT+cDTNKOsnRNSxppWN4FpIQuauTJjHkX/HWAD9Lv3Evw1/EZfo0w/gE=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#B42C38;strokeColor=#85242F;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=0;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;">
+          <mxGeometry x="1712" y="1133" width="74" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="close-result" value="订单已结清关闭" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#507078;fontStyle=0;spacing=0;align=center;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1680" y="1186" width="144" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="follow" value="销售跟进未交数量&lt;br&gt;与未核销款项" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=12;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;">
+          <mxGeometry x="899" y="1328" width="274" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="follow-act" value="跟进" parent="follow" vertex="1" style="aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#F8F1E6;strokeColor=#604832;fontFamily=Noto Sans CJK SC;fontSize=12;spacing=0;whiteSpace=nowrap;fontColor=#507078;shape=stencil(rVbdepswDH0abvvFv8Bl28F78CXOwupiBmRJ3344poAEqPTbbgyyDzo6smwRidf2UtQm4oeqeDeR+BFxnjtr3a2futb94Kp+KPzgauMfXdG+9aj+7RbwMQ/mJZhKB7Noa3Pswty5vJtTmG67xr2ZW3nqBnxZXUxTdn5VZJF4PbvG/GzctToF25aV+eVKT/14PD4K695hPqGOhQ/Yj+uYOXUf/RSCeOJL3NFZ13h/j+cDF3EhmEq0nqPPpbXr2ExmefYyxxpry7r16b4HlAxJ+QgWP4DEMgkSyxSmDYGOU3XhBfm3d/dnRsIBieI4bxNSAKQEhL+vxckjGYx8MEUS7Dsfgh2kfHCwvsrKNKCloChhUhJaoGyREmJEjNTEUM24PtiSyCFXMN2MEB5DNcluqBJEAATyaF07FUz/MtXMSkFtl3ae50kGMrpZfDBwIm6ttpFov3SK9gtu17g82EReRyiIdicrQ7QK1Tyx9QKJZbsLijwemvCK1HBGqxnXOfC9zssAb/odWsSKTto/VC91jSfP+iDkrubAn+SeOhcHkAKWbmdLpgQUqNp9Hpd6Fq1mOAUjqwa9RoNWo7/oNAvnIv1/zve26a2dULAYGXUIFIfViO59FRMXCb4dFHT12QFHX+hSYpqKCztD7VWhq2b4c9hRQ4utU7Dpfx7IG2jzl7k127o5Jf5x66fCz6XI/gI=);labelPosition=center;" connectable="0">
+          <mxGeometry x="16" y="20" width="42" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="start-order" parent="1" source="start" target="create" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="review-order" parent="1" source="create" target="plan" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="review-order-label" value="待评审" parent="review-order" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dates" parent="1" source="plan" target="promise" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="dates-label" value="两批交期" parent="dates" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="commitment" parent="1" source="promise" target="confirm" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="commitment-label" value="可承诺" parent="commitment" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check-credit" parent="1" source="confirm" target="credit" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="check-credit-label" value="订单已确认" parent="check-credit" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no-commitment" parent="1" source="promise" target="reject" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="909" y="316" />
+              <mxPoint x="325" y="316" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no-commitment-label" value="无法承诺" parent="no-commitment" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.29" y="0">
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rejected" parent="1" source="reject" target="reject-end" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="credit-over" parent="1" source="credit" target="freeze" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0.0135135;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-over-label" value="超限（本单）" parent="credit-over" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.48" y="0">
+            <mxPoint as="offset" x="58" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frozen-set" parent="1" source="freeze" target="frozen" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="frozen-set-label" value="已冻结" parent="frozen-set" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="request-credit" parent="1" source="frozen" target="approve" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="request-credit-label" value="报例外" parent="request-credit" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-signed" parent="1" source="approve" target="unfreeze" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="credit-signed-label" value="已签 CR-08" parent="credit-signed" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-70" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-clear" parent="1" source="credit" target="batch" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1826" y="246" />
+              <mxPoint x="1826" y="674" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-clear-label" value="未超限" parent="credit-clear" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.69" y="0">
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="released" parent="1" source="unfreeze" target="batch" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#AA4717;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="674" y="501" />
+              <mxPoint x="1662" y="501" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="released-label" value="本单解冻生效，可按批备货" parent="released" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#AA4717;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-13" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inspect-batch" parent="1" source="batch" target="available" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="batch-ready" parent="1" source="available" target="ship" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="batch-ready-label" value="A 批 60 件&lt;br&gt;现货" parent="batch-ready" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-25" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b-not-ready" parent="1" source="available" target="wait-b" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1392.5" y="767" />
+              <mxPoint x="1683" y="767" />
+              <mxPoint x="1683" y="842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b-not-ready-label" value="B 批待完工" parent="b-not-ready" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.22" y="0">
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b-available" parent="1" source="wait-b" target="ship" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#936900;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1130.5" y="842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b-available-label" value="B 批 40 件完工" parent="b-available" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#936900;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.4" y="0">
+            <mxPoint as="offset" x="0" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shipment" parent="1" source="ship" target="receive" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="shipment-label" value="本批实物&lt;br&gt;及出库单" parent="shipment" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-26" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="receipt-paper" parent="1" source="receive" target="proof" edge="1" style="shape=mxgraph.lean_mapping.manual_info_flow_edge;html=1;strokeWidth=2.1;edgeStyle=none;rounded=0;strokeColor=#2B5362;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="receipt-paper-label" value="本批签收单" parent="receipt-paper" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="receipt-ready" parent="1" source="proof" target="invoice" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="receipt-ready-label" value="已取得" parent="receipt-ready" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="receipt-not-yet" parent="1" source="proof" target="wait-proof" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="539" y="765" />
+              <mxPoint x="798" y="765" />
+              <mxPoint x="798" y="842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="receipt-not-yet-label" value="本批尚缺" parent="receipt-not-yet" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.25" y="0">
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="receipt-filled" parent="1" source="wait-proof" target="invoice" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#936900;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.77692307692;entryY=0.9864865;entryPerimeter=0;">
+<mxGeometry as="geometry" relative="1">
+<Array as="points">
+<mxPoint x="314.2" y="842" />
+</Array>
+</mxGeometry>
+</mxCell>
+        <mxCell id="receipt-filled-label" value="本批签收单补齐" parent="receipt-filled" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#936900;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.416" y="0">
+            <mxPoint as="offset" x="0" y="-17" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="invoice-booked" parent="1" source="invoice" target="settle" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="235" y="960" />
+              <mxPoint x="450" y="960" />
+              <mxPoint x="450" y="1081" />
+              <mxPoint x="239.5" y="1081" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="invoice-booked-label" value="本批已登记应收&lt;br&gt;收到一笔银行回单" parent="invoice-booked" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.16" y="0">
+            <mxPoint as="offset" x="0" y="-26" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="settled" parent="1" source="settle" target="review" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="settled-label" value="计入本单核销" parent="settled" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-20" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="totals" parent="1" source="review" target="close-check" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="totals-label" value="本单两项累计" parent="totals" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-20" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="both-satisfied" parent="1" source="close-check" target="close" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="both-satisfied-label" value="两项均齐" parent="both-satisfied" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-20" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="closed" parent="1" source="close" target="close-end" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="closed-label" value="已关单" parent="closed" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="0" y="-19" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pending" parent="1" source="close-check" target="follow" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="pending-label" value="任一未齐" parent="pending" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint as="offset" x="63" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="changed" parent="1" source="follow" target="review" edge="1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#2B5362;strokeWidth=2.1;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="644" y="1372" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="changed-label" value="新签收或核销记录已更新" parent="changed" vertex="1" connectable="0" style="edgeLabel;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#2B5362;whiteSpace=nowrap;resizable=0;labelBackgroundColor=#EDF4F1;">
+          <mxGeometry relative="1" as="geometry" x="-0.37" y="0">
+            <mxPoint as="offset" x="0" y="-18" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ledger-title" value="SO-2608　分批单据与余款" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=25;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="56" y="1484" width="1110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-head" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#DCEBE4;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="56" y="1532" width="1788" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-a" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="56" y="1578" width="1788" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-b" value="" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;movable=0;resizable=0;editable=0;pointerEvents=0;html=1;" connectable="0">
+          <mxGeometry x="56" y="1641" width="1788" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-0-0" value="批次" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="72" y="1534" width="140" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-0-1" value="出库与客户签收" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="227" y="1534" width="372" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-0-2" value="开票与应收" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="617" y="1534" width="356" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-0-3" value="银行回单与核销" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="989" y="1534" width="442" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-0-4" value="本批未核销余额" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1450" y="1534" width="372" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-1-0" value="A　60 件" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="72" y="1581" width="140" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-1-1" value="9/08 DN-01 出库 60 件&lt;br&gt;9/09 R-01 签收 60 件" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="227" y="1581" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-1-2" value="9/09 INV-01&lt;br&gt;60 × 200 = 12,000 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="617" y="1581" width="356" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-1-3" value="9/12 RC-01　核销 12,000 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="989" y="1581" width="442" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-1-4" value="9/12　0 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1450" y="1581" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-2-0" value="B　40 件" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="72" y="1644" width="140" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-2-1" value="9/15 DN-02 出库 40 件&lt;br&gt;9/16 R-02 签收 40 件" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="227" y="1644" width="372" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-2-2" value="9/16 INV-02&lt;br&gt;40 × 200 = 8,000 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="617" y="1644" width="356" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-2-3" value="9/22 RC-02　核销 5,000 元&lt;br&gt;9/25 RC-03　核销 3,000 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="989" y="1644" width="442" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ledger-2-4" value="9/22　3,000 元&lt;br&gt;9/25　0 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1450" y="1644" width="372" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="day-0" value="9/12　A 批结清，B 批待交" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="72" y="1727" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="day-result-0" value="签收 60 件，核销 12,000 元。尚欠交 40 件。" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="72" y="1757" width="550" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="day-1" value="9/22　货已签齐，仍欠 3,000 元" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="655" y="1727" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="day-result-1" value="签收 100 件，核销 17,000 元。欠款属 B 批。" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="655" y="1757" width="550" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="day-2" value="9/25　凭 RC-03 核销尾款，可结单" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#225344;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1234" y="1727" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="day-result-2" value="签收 100 件，核销 20,000 元。销售可关闭整单。" parent="1" vertex="1" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" connectable="0">
+          <mxGeometry x="1234" y="1757" width="550" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

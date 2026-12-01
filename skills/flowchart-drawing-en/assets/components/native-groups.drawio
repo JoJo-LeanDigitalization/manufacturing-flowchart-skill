@@ -1,0 +1,55 @@
+<mxfile host="localhost" compressed="false">
+  <diagram id="native-groups" name="原生构件">
+    <mxGraphModel page="0" pageScale="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="shape=stencil(rVRRcoMgED2Nn+0IhEa/0/QCPQGjWGkVLJJqbl8IaAcsjJ3mR3m7b99bZDFDp7ElA81gzklPM/ScQfiqiFQ6QqQUk8Z6OdlMWVjYWogdJONAK2VjDZtpbcOjkuKDTqxWjs94SyVTJovOGTpVgnNdyAQf14AuIowb+9kW5Vbs6tAjtnjQSj1VVHqsDL7ElcDdlNbaq1dzByWwS0kvNt+uEZK+SXHhtcUd03ky6DLzvMnYrC9laO+CcR27vaLEgZhjNKtefNHY+QD0i36MfMDbff3Y2PHZ0wLwTxbkyR7w0z/YMCB/XkhtyCBgO/zgOpuhy5cuD73jjniXgfcxbQ7y3HeHpe++6jmM0vZrsw4e/7Z3HLjjwH3B+z78oUiygxHYsINeC7/Vhb60WvidbubU9y7SNyBtvYzfYr1uBEbGs+rESKOXpmFdt704ehH+HnTI/vnR+Rs=);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#307957;strokeColor=#235E45;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=9;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;" value="开始" vertex="1">
+          <mxGeometry height="44" width="74" x="25" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="done" parent="1" style="shape=stencil(rVTbcoIwEP2avDq5iGmfLfwHA0HSQsIQrPL3XVjlZkUy41N2N2dP9hoiji6PK0U4NXGpiPginEfaaJeDyemTAR2kC97ID1RzVIMDqrGrVNKgLdNXlaLZNbX9URedNje8NrmqddPdipCIY2KNAUdtjRsM4BRrAxh6RSeKZO1N2wWoV8BUqkbVMxTh0XMm9jamwbed+byBiW1iAuGhdpmt1am2Z5OiXmijvq2GBtL+6Inwfk5WxV1/Oqm0v2pSrn9zHNw6/hF8EB7g+xi184e2offMJ5D7iD5BL3J8gaY+gdD1HJPCOrXo6diJTBcFrs8UgpbEFrYGM549O+EiikIZ7hePTDcQlnjcRLZjW6dAzpNeLz7zAMv9vELSBy0+fQIJ+PoUSB+0VyAvclyfgscJAGG552DCL1yEfw==);aspect=fixed;html=1;strokeWidth=1.8;fillColor=#B42C38;strokeColor=#85242F;fontColor=#FFFFFF;align=center;verticalAlign=middle;verticalLabelPosition=middle;labelPosition=center;spacing=0;spacingRight=0;fontFamily=Noto Sans CJK SC;fontStyle=1;fontSize=14;" value="结束" vertex="1">
+          <mxGeometry height="46" width="64" x="155" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-paper" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=64;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;" value="仓储员核对实点并签妥&lt;br&gt;纸质收货单 SH-027" vertex="1">
+          <mxGeometry height="96" width="342" x="25" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-paper-act" connectable="0" parent="issue-paper" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" value="签妥" vertex="1">
+          <mxGeometry height="33" width="42" x="16" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-paper-obj" connectable="0" parent="issue-paper" style="shape=stencil(nZXLcoMgFIafhm0HIbFmmTHpuq/AKFZaAxZMYt++3KYKRlq7Uc7h4/xcfhTgUrWkpwBBTi4U4BNA6FUyPtBa51RL6aAzunl3fTl0YevDwoVE9bQaXK5hoxls0mqQ4oPeWT14nvGWSmZL4jPAZSMkfZPiymsXd4zTd8G4HmtfdpDrtwUBepnAivQ6ZZ6rWE+MsmldxM2scnRs5pfx5cLdg+oTjIsN8D4L4Ox5C52jiP68EnMOYxbhPs79XEbkp3bw/SjsX1GPdmFBR+pFWryItOO1hNrhnuablCPhn2WgxwdUdULReUI3JmM0rOucT+eIIrcgNlQlOiGN4+zbSgGEz3l5Oh7+6LvISvstvvvNSjBN/2cXJFWDvqHBxsyutP4qTFcbPcWKq5cvD2aKcHJdkVMWdLI2Tptwh9J0svYObqm9oNO1i7QzcJoOjnZ5rLoRf3h1yv0IdASPFobf);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FBF4E9;strokeColor=#705635;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" value="纸质收货单" vertex="1">
+          <mxGeometry height="33" width="40" x="284" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="qms-sign" parent="1" style="shape=stencil(rVRRbsMgDD0NvxOEpc1+13UX2Alo4i5oBCJgzbLTD+aoDamaJlL/nu3n5ydjQfjO1aIFklEtGiD8jWTZR+88NCHVSV2ZLmQixhrLKMY1xttnDIVrofSYOwkrxUEBVpy35gs6WfmhReoarPSxyveE75Q4gHo137pygf6DpA0298PUIjVBi8REzjAk2TtKlkbrYEca7c6J4ENI7S8jaDKCPuUYt8FcAx5swhpLXymxhymde/uk5wFKbJFSAFe7OxoLnza+D8b/0MbXvrXKZRdjSyd/h5PLJz6OUik8nHG2FfGGImrMCW6NZ5uJmJJ6RGb36AFcBi03USSqxayHWJshp8Iv+QplRtkKaUa3a7QZn2XfWVwA01MKKfx++P4P);html=1;whiteSpace=wrap;strokeWidth=1.85;align=center;verticalAlign=middle;fontSize=14;verticalLabelPosition=middle;labelPosition=center;container=1;collapsible=0;recursiveResize=0;dropTarget=1;strokeColor=#2B5362;fillColor=#FFFFFF;fontColor=#254853;" value="" vertex="1">
+          <mxGeometry height="134" width="404" x="25" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="qms-sign-title" connectable="0" parent="qms-sign" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#183D49;fontStyle=1;spacing=0;align=center;verticalAlign=middle;" value="质量管理系统 QMS" vertex="1">
+          <mxGeometry height="26" width="376" x="14" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qms-sign-manual" parent="qms-sign" style="rounded=1;absoluteArcSize=1;arcSize=13;strokeColor=#2B5362;strokeWidth=1.85;fillColor=#FFFFFF;fontColor=#183D49;fontFamily=Noto Sans CJK SC;fontSize=17;html=1;whiteSpace=wrap;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;spacingLeft=65;spacingRight=64;spacingTop=1;spacingBottom=1;container=1;collapsible=0;recursiveResize=0;dropTarget=1;" value="质检员签发 SH-027&lt;br&gt;检验结果：8 合格、2 隔离" vertex="1">
+          <mxGeometry height="80" width="372" x="16" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="qms-sign-manual-act" connectable="0" parent="qms-sign-manual" style="shape=stencil(pVbbcoMgEP0a3wW85dEm6X8wShpbIxbMrV9fEKwB4yY2M5noLoc9y2FhDcha7mnLAhw29MACsgkwzttW8BOtlVN29NAql3o9m8EsM+bemElkTCpbVnTGt6surDRu2Qn+xc5V2Vl81eyZqDo9SrZBmCvM+CPrHRfsQ/BjU94ZHkB11bBPXjXK6h99YDOpJw3wu55tgAVV+Yf6fwY2Q9JSnbKOcuAnrc/Frt9MvhorvcM4YslqAThywWgROobRGQwuai7ZrUO9jOvfVXVt9vHfoi0SgrwixATtJoJiB40JnEkCoe9qMCgB0pIQpMUrGA3GjmC5Bu3n0M7OP7nrkp6c6tEFU/CaC33w+mfPFWCyecvz1faV4xcjV5vIy//7SEuNRhZux6/I1fKCvXDWxjEcL4rdeCiD46EFJeOnnrlUqcuUxCDTJFwawpn78TwllmSeIFj0oWcMVJNNdEv2L3P3UM6hiVvg+PlleBcLGGiCTuAkl1+xZC2Y7FQ/fHhW+p4mdPudu0MjuyO2hxO3h9vKoqKQ1Y/9BkD+AhZ0gdumrzjH5u+X6Nwh96SP4Vs6fYBecqX16JmPkH7MfC3duH8B);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#FAECE7;strokeColor=#81483B;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" value="签发" vertex="1">
+          <mxGeometry height="33" width="42" x="16" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="qms-sign-manual-obj" connectable="0" parent="qms-sign-manual" style="shape=stencil(rZXbcoMgEIafhnsDeMhlm8N7MEoSWiMOmEP79AU2HbMkwWRaL5Rdvt1Zdn+VsIXdiV4SmnViLwlbEkqXaqsG0Tpfo+vDXnaDczrrBNsVBXMHZlGBKWwv6wF8G3WWDbjtYPSnPKlmuPCq20mjQkq2Imyx0UZujT50Ddit6uSHVp2LDY8QBPshIaHrEaxF71z+/hCz4iiv7Y1q21q32vjA8AyhhLL39XK+4lF4L3zhfrXXIdEZeFYA+AUmr+5UN9L8NbpCdJ6mc5w7n79CFzRJ07/QE5Uwnj5l3WqLJucW4zT8GEFb14iRdnB6Qi6vCeOlOfYXHwqpu+RI3b+DE6a26vvygsyyqNT7xTySTo61ECsOd6ks0zRqym0Nz6t/Ha4n1U+xQmezV9Q/QecM0xPqxzRLay6q+4b+J809alvciPTrFNMTjaBpOvp84bbRtAh5mabTudMj4XmanhC4W8R/EOeCn5qzsrcAZz8=);aspect=fixed;html=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#E7F2F6;strokeColor=#28596F;fontFamily=Noto Sans CJK SC;fontSize=12;labelPosition=center;fontColor=#507078;whiteSpace=nowrap;spacing=0;" value="QMS 文件" vertex="1">
+          <mxGeometry height="33" width="40" x="314" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-note" connectable="0" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontColor=#193A47;fontFamily=Noto Sans CJK SC;fontSize=17;align=left;spacingLeft=14;shape=rectangle;fillColor=none;strokeColor=none;container=1;collapsible=0;spacing=0;" value="" vertex="1">
+          <mxGeometry height="78" width="354" x="25" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-note-bracket" connectable="0" parent="hold-note" style="html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;whiteSpace=wrap;fillColor=none;strokeColor=#2B5362;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="78" width="19" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-note-mark" connectable="0" parent="hold-note" style="ellipse;html=1;align=center;verticalAlign=middle;spacing=0;fillColor=#FFFFFF;strokeColor=#2B5362;strokeWidth=1.6;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#2B5362;whiteSpace=wrap;" value="?" vertex="1">
+          <mxGeometry height="25" width="25" x="27" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-note-title" connectable="0" parent="hold-note" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#183D49;fontStyle=1;spacing=0;align=left;verticalAlign=middle;" value="待客户确认" vertex="1">
+          <mxGeometry height="27" width="265" x="61" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="hold-note-body" connectable="0" parent="hold-note" style="text;html=1;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Noto Sans CJK SC;fontSize=16;fontColor=#183D49;fontStyle=0;spacing=0;align=left;verticalAlign=middle;" value="谁有权批准这 2 件隔离品的后续处置？" vertex="1">
+          <mxGeometry height="29" width="328" x="27" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

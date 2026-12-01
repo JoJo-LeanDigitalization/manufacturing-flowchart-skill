@@ -1,0 +1,9 @@
+<mxfile host="app.diagrams.net"><diagram id="oclssvwm-phb6" name="Page-1"><mxGraphModel grid="1" gridSize="10" page="0" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="fixed-region" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#ECF5F1;strokeColor=none;movable=0;resizable=0;pointerEvents=0;" vertex="1" parent="1" connectable="0">
+<mxGeometry x="40" y="40" width="640" height="300" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel></diagram></mxfile>
