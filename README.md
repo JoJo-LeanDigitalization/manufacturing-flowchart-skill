@@ -142,6 +142,10 @@ manufacturing-flowchart-skill/
 
 ---
 
-## Author
+## Author & Contact
 
-Built by **jojo** ([@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows. Issues, PRs, and manufacturing workflow feedback are welcome.
+Built by **jojo** ([@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows.
+
+- **Questions, showcase & workflow discussion**: [GitHub Discussions](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
+- **Bug reports & feature requests**: [GitHub Issues](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/issues)
+- **MES consulting / FDE delivery / direct contact**: [782876500@qq.com](mailto:782876500@qq.com)

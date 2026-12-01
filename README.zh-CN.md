@@ -110,6 +110,10 @@ node skills/flowchart-drawing/scripts/audit-layout.cjs "首图.drawio" "/路径/
 
 ---
 
-## 关于作者
+## 关于作者与联系合作
 
-由 **jojo**（[@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。欢迎提 Issue / Discussion 交流制造流程规范与 Skill 评测经验。
+由 **jojo**（[@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。
+
+- **技术交流、使用答疑与案例分享**：[GitHub Discussions](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
+- **问题反馈与改进建议**：[GitHub Issues](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/issues)
+- **MES 流程梳理 / FDE 驻场合作 / 商务联系**：[782876500@qq.com](mailto:782876500@qq.com)
