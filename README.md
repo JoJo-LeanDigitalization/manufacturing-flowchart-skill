@@ -1,6 +1,10 @@
+<div align="center">
+
 # Manufacturing Flowchart Skill (`flowchart-drawing` V1.9)
 
-**English** | [简体中文](README.zh-CN.md)
+**Editable draw.io Agent Skill (Bilingual ZH + EN) & Offline MCP Kit for Manufacturing & Business Processes**
+
+**English** · [简体中文](README.zh-CN.md) · [Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) · [Evaluation Proof](evals/README.md) · [Discussions](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
 
 [![Version](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
 [![CI (Windows)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
@@ -8,30 +12,89 @@
 [![L4 Eval](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![Clients](https://img.shields.io/badge/works%20with-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#quick-start)
 
-An **engineering-grade Agent Skill (Bilingual ZH + EN)** and **offline draw.io MCP kit** for drawing, reviewing, and revising unambiguous **manufacturing & business process flowcharts** (`.drawio`) — built with PDCA discipline, flush-edge native business stencils, deterministic Playwright geometry audits, and verified **L4 `pass^3 = 100%`** blind-reading evidence.
+</div>
+
+> Turn messy operational briefs into **executive-ready, editable `.drawio` flowcharts** — built with PDCA discipline, flush-edge native business stencils, **18-metric Playwright SVG geometry audits**, and verified **L4 `pass^3 = 100%`** blind-reading evidence.
 
 ---
 
-## Visual Showcase
+## Showcase Gallery (Click Any Diagram to Inspect Full Resolution)
 
-Generated directly as editable `.drawio` files with role handoffs, semantic color coding, left-aligned action icons, dual-frame system windows (`09`), electronic information flows (`59`), and zero overlapping labels:
+All diagrams below are **native editable `.drawio` files** verified with `0` blocking layout errors across 18 automated geometric checks:
 
-<p align="center">
-  <img src="skills/flowchart-drawing-en/assets/examples/systems.png" alt="Cross-system acknowledgment and timeout retry flowchart (English V1.9)" width="96%" />
-</p>
-<p align="center"><em>Worked example: Cross-system receipt confirmation, timeout retry, and duplicate-arrival handling (<a href="skills/flowchart-drawing-en/assets/examples/systems.drawio">editable .drawio</a>)</em></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing-en/assets/examples/systems.png">
+        <img src="skills/flowchart-drawing-en/assets/examples/systems.png" alt="Cross-system receipt, timeout retry, and duplicate arrival" width="100%" />
+      </a>
+      <br />
+      <strong>1. Cross-System Receipt &amp; Timeout Retry</strong><br />
+      SRM / WMS / QMS / ERP 5-stage handoff, <code>59</code> electronic flows, 30s retry timer &amp; duplicate-arrival routing ·
+      <a href="skills/flowchart-drawing-en/assets/examples/systems.drawio">editable .drawio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing-en/assets/examples/engineering-change.png">
+        <img src="skills/flowchart-drawing-en/assets/examples/engineering-change.png" alt="Engineering change and shop-floor rework release" width="100%" />
+      </a>
+      <br />
+      <strong>2. Engineering Change &amp; Shop-Floor Rework</strong><br />
+      Clear visual separation between online <code>09</code> QMS system actions and offline shop-floor milling ·
+      <a href="skills/flowchart-drawing-en/assets/examples/engineering-change.drawio">editable .drawio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing-en/assets/examples/equipment.png">
+        <img src="skills/flowchart-drawing-en/assets/examples/equipment.png" alt="Equipment maintenance and spare-part kitting synchronization" width="100%" />
+      </a>
+      <br />
+      <strong>3. Equipment Repair &amp; Spare-Part Kitting</strong><br />
+      Synchronized merge bar (approval + full kitting required) and shortage wait-and-return loop ·
+      <a href="skills/flowchart-drawing-en/assets/examples/equipment.drawio">editable .drawio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing-en/assets/examples/order.png">
+        <img src="skills/flowchart-drawing-en/assets/examples/order.png" alt="Multi-item order fulfillment and per-invoice processing" width="100%" />
+      </a>
+      <br />
+      <strong>4. Multi-Item Order &amp; Parallel Invoicing</strong><br />
+      Synchronized 3-component kit release contrasted with per-invoice independent processing ·
+      <a href="skills/flowchart-drawing-en/assets/examples/order.drawio">editable .drawio</a>
+    </td>
+  </tr>
+</table>
 
-<details>
-<summary><strong>More worked examples (Engineering Change &amp; First-Article Inspection)</strong></summary>
+### 1:1 Detail Closeups (Rendered Directly by Companion draw.io)
 
-<p align="center">
-  <img src="skills/flowchart-drawing-en/assets/examples/engineering-change.png" alt="Engineering change & rework release flowchart" width="94%" />
-</p>
-<p align="center">
-  <img src="examples/first-article-inspection/首件检验与返工.png" alt="First-article inspection and rework (Chinese)" width="94%" />
-</p>
-
-</details>
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-system-window-en.png">
+        <img src="docs/images/detail-system-window-en.png" alt="09 System dual-frame with left action icons" width="100%" />
+      </a>
+      <br />
+      <strong>Flush <code>09</code> System Dual-Frame &amp; Action Icons</strong><br />
+      Left action icon + right deliverable icon + zero-gap bound endpoints.
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-electronic-flow-en.png">
+        <img src="docs/images/detail-electronic-flow-en.png" alt="59 Electronic information flow and 30s wait timer" width="100%" />
+      </a>
+      <br />
+      <strong><code>59</code> Electronic Flow &amp; Timeout Retry Loop</strong><br />
+      Clean lightning arrows, unobstructed labels, and explicit yellow <code>03</code> wait timer.
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-semantic-callout-en.png">
+        <img src="docs/images/detail-semantic-callout-en.png" alt="Semantic state fill and client verification callout" width="100%" />
+      </a>
+      <br />
+      <strong>Semantic States &amp; Client Questions</strong><br />
+      Ice-blue restricted hold state paired with explicit <code>? Verify with client</code> callouts.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -47,9 +110,19 @@ Generated directly as editable `.drawio` files with role handoffs, semantic colo
 
 ---
 
-## Quick Start
+## Live Offline Editor Experience (Included in Release Kit)
 
-Choose the track that fits your setup:
+Instead of editing raw XML blind, the Release bundle includes a customized offline **Next AI Draw.io 0.4.15 + draw.io 32.0.2** editor connected directly to your AI client via MCP, complete with the custom **`普通流程图` manufacturing stencil sidebar**, live version history, and instant drag-and-edit support:
+
+<p align="center">
+  <a href="docs/images/editor-offline-preview.png">
+    <img src="docs/images/editor-offline-preview.png" alt="Live offline draw.io editor connected via MCP with custom manufacturing stencil palette" width="96%" />
+  </a>
+</p>
+
+---
+
+## Quick Start
 
 ### Track A (Recommended): Complete Offline Kit — Windows + Codex / Antigravity / DSH
 
@@ -125,6 +198,7 @@ manufacturing-flowchart-skill/
 ├── README.md / README.zh-CN.md        # Bilingual documentation
 ├── LICENSE                            # Apache License 2.0
 ├── THIRD_PARTY_NOTICES.md             # Upstream licenses & draw.io graphic notice
+├── docs/images/                       # 1:1 detail closeups, editor preview & social card
 ├── skills/
 │   ├── flowchart-drawing/             # V1.9 Chinese Skill (rules, stencils, 5 examples, scripts)
 │   └── flowchart-drawing-en/          # V1.9 English Skill (fully aligned)

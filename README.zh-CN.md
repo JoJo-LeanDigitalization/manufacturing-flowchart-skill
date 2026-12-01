@@ -1,6 +1,10 @@
+<div align="center">
+
 # 制造业务流程图 Agent Skill（`flowchart-drawing` V1.9）
 
-[English](README.md) | **简体中文**
+**面向制造业与复杂业务场景的工程化 draw.io 流程图 Skill（中英双语）与离线 MCP 绘图套件**
+
+[English](README.md) · **简体中文** · [下载 Release `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) · [L4 评测证据](evals/README.md) · [技术交流区](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
 
 [![版本](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
 [![CI (Windows)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
@@ -8,30 +12,91 @@
 [![L4 盲测](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![适配客户端](https://img.shields.io/badge/支持-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#快速安装与使用)
 
-一套面向制造业与复杂业务场景的 **工程化 draw.io 流程图 Agent Skill（中英双语 V1.9）** 与 **离线 MCP 绘图套件**。不靠玄学提示词，而是用 **PDCA 业务核对 + 贴边原生业务构件 + Playwright 18 项像素级几何自动审计 + L4 `pass^3 = 100%` 盲测闭环**，让 AI 稳定产出能直接拿去和客户/产线对口径的可编辑 `.drawio` 流程图。
+</div>
+
+> 不靠玄学提示词，而是用 **PDCA 业务核对 + 贴边原生业务构件 + Playwright 18 项像素级几何自动审计 + L4 `pass^3 = 100%` 盲测闭环**，让 AI 稳定产出能直接拿去和产线/客户对口径的可编辑 `.drawio` 流程图。
 
 ---
 
-## 成图效果预览
+## 精选制造场景成图画廊（点击任意图片放大查看原图）
 
-所有范图均为可编辑原生 `.drawio` 文件，包含岗位交接、放行凭据、左侧业务示意图标、系统双框（`09`）、跨系统电子信息流（`59`）与语义配色：
+以下 4 张均为 **AI 依据本 Skill 产出的可编辑 `.drawio` 原图**，全部通过 18 项自动几何审图（`0` 穿线、`0` 压框、`0` 箭尖偏移）：
 
-<p align="center">
-  <img src="examples/first-article-inspection/首件检验与返工.png" alt="首件检验与返工流程图" width="96%" />
-</p>
-<p align="center"><em>快速上手练习范图：首件检验、不合格返工与复检放行（<a href="examples/first-article-inspection/首件检验与返工.drawio">下载可编辑 .drawio</a> · <a href="examples/first-article-inspection/业务材料.md">查看业务原材料</a>）</em></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing/assets/examples/systems.png">
+        <img src="skills/flowchart-drawing/assets/examples/systems.png" alt="跨系统回执、超时重发与重复到达流程图" width="100%" />
+      </a>
+      <br />
+      <strong>1. 跨系统回执、超时重发与重复到达</strong><br />
+      SRM / WMS / QMS / ERP 五阶段跨网交互，<code>59</code> 蓝色电子信息流 + 30 秒重试与重复到达分流 ·
+      <a href="skills/flowchart-drawing/assets/examples/systems.drawio">下载 .drawio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing/assets/examples/engineering-change.png">
+        <img src="skills/flowchart-drawing/assets/examples/engineering-change.png" alt="工程变更与返工指令流程图" width="100%" />
+      </a>
+      <br />
+      <strong>2. 工程变更与现场返工指令</strong><br />
+      <code>09</code> QMS 系统双框（线上签发）与线下现场补铣清晰并列区分 ·
+      <a href="skills/flowchart-drawing/assets/examples/engineering-change.drawio">下载 .drawio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing/assets/examples/equipment.png">
+        <img src="skills/flowchart-drawing/assets/examples/equipment.png" alt="设备故障维修与备件齐套领用流程图" width="100%" />
+      </a>
+      <br />
+      <strong>3. 设备维修与备件齐套领用</strong><br />
+      审批与备件齐套双路同步汇合横杆 + 缺件等待回线，杜绝“未齐套先制单” ·
+      <a href="skills/flowchart-drawing/assets/examples/equipment.drawio">下载 .drawio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="skills/flowchart-drawing/assets/examples/order.png">
+        <img src="skills/flowchart-drawing/assets/examples/order.png" alt="多件订单齐套放行与分批开票流程图" width="100%" />
+      </a>
+      <br />
+      <strong>4. 多件订单齐套放行与分批开票</strong><br />
+      三种组件齐套汇合放行 vs 发票逐张并行流转，清晰拆解多件与整单口径 ·
+      <a href="skills/flowchart-drawing/assets/examples/order.drawio">下载 .drawio</a>
+    </td>
+  </tr>
+</table>
 
-<details>
-<summary><strong>展开更多范图：跨系统回执重试与工程变更</strong></summary>
+### 1:1 像素级细节特写（随包 draw.io 真实渲染）
 
-<p align="center">
-  <img src="skills/flowchart-drawing/assets/examples/systems.png" alt="跨系统回执与超时重发流程图" width="95%" />
-</p>
-<p align="center">
-  <img src="skills/flowchart-drawing/assets/examples/engineering-change.png" alt="工程变更与返工指令流程图" width="95%" />
-</p>
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-system-window-zh.png">
+        <img src="docs/images/detail-system-window-zh.png" alt="09 系统双框与左侧业务动作小图标特写" width="100%" />
+      </a>
+      <br />
+      <strong>贴边 <code>09</code> 系统双框 + 左右双图标</strong><br />
+      左侧标动作、右侧标交付物，四向线端零缝贴合不留白。
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-electronic-flow-zh.png">
+        <img src="docs/images/detail-electronic-flow-zh.png" alt="59 蓝色电子信息流闪电线与 30 秒超时等待特写" width="100%" />
+      </a>
+      <br />
+      <strong><code>59</code> 蓝色闪电信息流 + 超时续等</strong><br />
+      接口字段线标清晰避让，黄色 <code>03</code> 等待框与回线去向一目了然。
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="docs/images/detail-semantic-callout-zh.png">
+        <img src="docs/images/detail-semantic-callout-zh.png" alt="冰蓝限制状态与待客户确认现场批注特写" width="100%" />
+      </a>
+      <br />
+      <strong>语义底色提醒 +「待客户确认」批注</strong><br />
+      冰蓝标出限制状态，业务缺口直接挂成客户能回答的现场问题。
+    </td>
+  </tr>
+</table>
 
-</details>
+> 另附极简入门练习图：[首件检验与返工（预览 PNG）](examples/first-article-inspection/首件检验与返工.png) · [可编辑 .drawio](examples/first-article-inspection/首件检验与返工.drawio) · [一页业务材料](examples/first-article-inspection/业务材料.md)
 
 ---
 
@@ -44,6 +109,18 @@
 | **确定性自动审图** | 全靠人工肉眼碰运气 | 自带 **双脚本自动验收**：`compare-connections.py` 查接线偏移 + `audit-layout.cjs` 启动无头浏览器做 **18 项渲染后几何审计**（穿线/压框/箭尖/判断尖端/标题越界） |
 | **实测质量证据** | 无评测数据 | **10 份中英官方案例**（各 183 条边）0 报错；未见新题 `PB-914` 连续 3 次隔离首绘 **L4 `pass^3 = 3/3`（100%）** 通过匿名盲读与真实编辑重开（[查看完整证据](evals/README.md)） |
 | **多端一键接入** | 手改各种 JSON/TOML 容易踩反斜杠坑 | 覆盖 **Codex / Antigravity / DSH / Claude Code / Cursor**，附 Windows 无依赖三端一键配置脚本（自动备份、幂等防重复） |
+
+---
+
+## 定制离线编辑器实景（随 Release 完整包开箱即用）
+
+不是冷冰冰的一堆 XML——Release 完整包自带定制离线 **Next AI Draw.io 0.4.15 + draw.io 32.0.2**，通过 MCP 与 AI 实时联动，左栏内置 **「普通流程图」制造业专属图库**，右侧自带版本回退，AI 画完可以直接在浏览器里拖拽微调并导出：
+
+<p align="center">
+  <a href="docs/images/editor-offline-preview.png">
+    <img src="docs/images/editor-offline-preview.png" alt="离线 Next AI Draw.io 编辑器实景：已连接 MCP 服务器并展开左侧普通流程图制造业图库" width="96%" />
+  </a>
+</p>
 
 ---
 
