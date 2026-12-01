@@ -1,102 +1,103 @@
 <div align="center">
 
-# 制造业务流程图 Agent Skill（`flowchart-drawing` V1.9）
+# 制造业务流程图 AI 绘图工具与规范（V1.9）
 
-**面向制造业与复杂业务场景的工程化 draw.io 流程图 Skill（中英双语）与离线 MCP 绘图套件**
+**让 AI 稳定画出能直接拿去和产线、客户对口径的可编辑 `.drawio` 流程图（中英双语）**
 
-[English](README.md) · **简体中文** · [下载 Release `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) · [L4 评测证据](evals/README.md) · [技术交流区](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
+[English](README.md) · **简体中文** · [下载安装包 `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) · [实测质量报告](evals/README.md) · [交流答疑](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
 
-[![版本](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
-[![CI (Windows)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
-[![协议](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![L4 盲测](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
-[![适配客户端](https://img.shields.io/badge/支持-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#快速安装与使用)
+[![版本](https://img.shields.io/badge/版本-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
+[![Windows 自动测试](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
+[![开源协议](https://img.shields.io/badge/协议-Apache--2.0-blue)](LICENSE)
+[![盲测通过率](https://img.shields.io/badge/复杂流程盲测-3%2F3%20一次通过-2e7d32)](evals/README.md)
+[![适用工具](https://img.shields.io/badge/支持-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#快速上手5-分钟装好)
 
 </div>
 
-> 让 AI 不再画出“只能看个大概、没法落地”的草稿图——**把岗位交接、异常返工和系统接口画明白，自动检查 18 项排版毛病，直接输出能拿去和产线、客户对口径的可编辑 `.drawio` 流程图。**
+> 平时直接让 AI 画流程图，经常出现“只画顺利情况、漏掉返工处理、箭头乱穿文字、画完还得推倒重画”的问题。
+> 这套开源工具把**业务梳理规范、制造业专属图标、离线画布和自动排错**打包在了一起——你只要给 AI 一段业务文字，它就能画出清晰、专业、且可以随时拖着改的 `.drawio` 流程图。
 
 ---
 
-## 精选制造场景成图画廊（点击任意图片放大查看原图）
+## 先看实际画出来的效果（点击图片可放大）
 
-以下 4 张均为 **AI 依据本 Skill 产出的可编辑 `.drawio` 原图**，全部通过 18 项自动几何审图（`0` 穿线、`0` 压框、`0` 箭尖偏移）：
+下面 4 张全都是按这套规范生成的**可编辑 `.drawio` 原图**，涵盖了制造业和企业日常最常见的复杂场景：
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="skills/flowchart-drawing/assets/examples/systems.png">
-        <img src="skills/flowchart-drawing/assets/examples/systems.png" alt="跨系统回执、超时重发与重复到达流程图" width="100%" />
+        <img src="skills/flowchart-drawing/assets/examples/systems.png" alt="跨系统接口与超时重试流程图" width="100%" />
       </a>
       <br />
-      <strong>1. 跨系统回执、超时重发与重复到达</strong><br />
-      SRM / WMS / QMS / ERP 五阶段跨网交互，<code>59</code> 蓝色电子信息流 + 30 秒重试与重复到达分流 ·
-      <a href="skills/flowchart-drawing/assets/examples/systems.drawio">下载 .drawio</a>
+      <strong>1. 跨系统接口与超时重试</strong><br />
+      把 SRM / WMS / QMS / ERP 多系统对接画明白：传什么数据、30 秒没回执怎么重发、重复收到怎么防重，一目了然 ·
+      <a href="skills/flowchart-drawing/assets/examples/systems.drawio">下载源图 (.drawio)</a>
     </td>
     <td width="50%" valign="top">
       <a href="skills/flowchart-drawing/assets/examples/engineering-change.png">
-        <img src="skills/flowchart-drawing/assets/examples/engineering-change.png" alt="工程变更与返工指令流程图" width="100%" />
+        <img src="skills/flowchart-drawing/assets/examples/engineering-change.png" alt="工程变更与现场返工流程图" width="100%" />
       </a>
       <br />
-      <strong>2. 工程变更与现场返工指令</strong><br />
-      <code>09</code> QMS 系统双框（线上签发）与线下现场补铣清晰并列区分 ·
-      <a href="skills/flowchart-drawing/assets/examples/engineering-change.drawio">下载 .drawio</a>
+      <strong>2. 工程变更与现场返工</strong><br />
+      一眼分清哪一步是在 QMS 系统里线上签发、哪一步是工人到现场线下补加工，交接清清楚楚 ·
+      <a href="skills/flowchart-drawing/assets/examples/engineering-change.drawio">下载源图 (.drawio)</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="skills/flowchart-drawing/assets/examples/equipment.png">
-        <img src="skills/flowchart-drawing/assets/examples/equipment.png" alt="设备故障维修与备件齐套领用流程图" width="100%" />
+        <img src="skills/flowchart-drawing/assets/examples/equipment.png" alt="设备维修与备件齐套领用流程图" width="100%" />
       </a>
       <br />
-      <strong>3. 设备维修与备件齐套领用</strong><br />
-      审批与备件齐套双路同步汇合横杆 + 缺件等待回线，杜绝“未齐套先制单” ·
-      <a href="skills/flowchart-drawing/assets/examples/equipment.drawio">下载 .drawio</a>
+      <strong>3. 设备维修与备件齐套</strong><br />
+      审批通过和备件全部齐套两个条件必须同时满足才开单出库，缺件时沿回线等待补齐，不遗漏边界 ·
+      <a href="skills/flowchart-drawing/assets/examples/equipment.drawio">下载源图 (.drawio)</a>
     </td>
     <td width="50%" valign="top">
       <a href="skills/flowchart-drawing/assets/examples/order.png">
         <img src="skills/flowchart-drawing/assets/examples/order.png" alt="多件订单齐套放行与分批开票流程图" width="100%" />
       </a>
       <br />
-      <strong>4. 多件订单齐套放行与分批开票</strong><br />
-      三种组件齐套汇合放行 vs 发票逐张并行流转，清晰拆解多件与整单口径 ·
-      <a href="skills/flowchart-drawing/assets/examples/order.drawio">下载 .drawio</a>
+      <strong>4. 多件订单与分批开票</strong><br />
+      同一笔订单里，三种组件必须齐套才放行，发票却可以逐张先办理——不同节奏在一张图里讲透 ·
+      <a href="skills/flowchart-drawing/assets/examples/order.drawio">下载源图 (.drawio)</a>
     </td>
   </tr>
 </table>
 
-### 1:1 像素级细节特写（随包 draw.io 真实渲染）
+### 放大看看局部细节
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
       <a href="docs/images/detail-system-window-zh.png">
-        <img src="docs/images/detail-system-window-zh.png" alt="09 系统双框与左侧业务动作小图标特写" width="100%" />
+        <img src="docs/images/detail-system-window-zh.png" alt="系统双框与操作小图标细节" width="100%" />
       </a>
       <br />
-      <strong>贴边 <code>09</code> 系统双框 + 左右双图标</strong><br />
-      左侧标动作、右侧标交付物，四向线端零缝贴合不留白。
+      <strong>系统操作与线下手工一眼分清</strong><br />
+      系统双框配左侧操作图标、右侧单据图标，连线严丝合缝贴边。
     </td>
     <td width="33.3%" valign="top">
       <a href="docs/images/detail-electronic-flow-zh.png">
-        <img src="docs/images/detail-electronic-flow-zh.png" alt="59 蓝色电子信息流闪电线与 30 秒超时等待特写" width="100%" />
+        <img src="docs/images/detail-electronic-flow-zh.png" alt="蓝色闪电电子信息流与等待超时细节" width="100%" />
       </a>
       <br />
-      <strong><code>59</code> 蓝色闪电信息流 + 超时续等</strong><br />
-      接口字段线标清晰避让，黄色 <code>03</code> 等待框与回线去向一目了然。
+      <strong>跨系统传数据与超时等待</strong><br />
+      蓝色闪电线标出系统接口，字段文字不压线，黄色等待框写清超时去向。
     </td>
     <td width="33.3%" valign="top">
       <a href="docs/images/detail-semantic-callout-zh.png">
-        <img src="docs/images/detail-semantic-callout-zh.png" alt="冰蓝限制状态与待客户确认现场批注特写" width="100%" />
+        <img src="docs/images/detail-semantic-callout-zh.png" alt="异常隔离提醒与待客户确认批注细节" width="100%" />
       </a>
       <br />
-      <strong>语义底色提醒 +「待客户确认」批注</strong><br />
-      冰蓝标出限制状态，业务缺口直接挂成客户能回答的现场问题。
+      <strong>异常提醒与「待客户确认」批注</strong><br />
+      冰蓝高亮隔离受限状态，资料没写清的地方直接挂成现场可追问的问题。
     </td>
   </tr>
 </table>
 
-> 另附极简入门练习图：[首件检验与返工（预览 PNG）](examples/first-article-inspection/首件检验与返工.png) · [可编辑 .drawio](examples/first-article-inspection/首件检验与返工.drawio) · [一页业务材料](examples/first-article-inspection/业务材料.md)
+> 想先看一张更简单的入门图？点这里：[首件检验与返工（预览图）](examples/first-article-inspection/首件检验与返工.png) · [可编辑源图 (.drawio)](examples/first-article-inspection/首件检验与返工.drawio) · [练习文字材料](examples/first-article-inspection/业务材料.md)
 
 ---
 
@@ -112,85 +113,96 @@
 
 ---
 
-## 定制离线编辑器实景（随 Release 完整包开箱即用）
+## 自带离线画布：AI 画完，你随时可以直接拖着改
 
-不是冷冰冰的一堆 XML——Release 完整包自带定制离线 **Next AI Draw.io 0.4.15 + draw.io 32.0.2**，通过 MCP 与 AI 实时联动，左栏内置 **「普通流程图」制造业专属图库**，右侧自带版本回退，AI 画完可以直接在浏览器里拖拽微调并导出：
+下载完整包后，不需要联网、也不用自己装 draw.io：AI 一边画图、浏览器一边实时显示；左侧直接备好了制造业常用的专属图形库（动作框、系统双框、等待、批注等），右侧随时可以退回历史版本，画完点一下就能保存成标准 `.drawio` 或高清图片。
 
 <p align="center">
   <a href="docs/images/editor-offline-preview.png">
-    <img src="docs/images/editor-offline-preview.png" alt="离线 Next AI Draw.io 编辑器实景：已连接 MCP 服务器并展开左侧普通流程图制造业图库" width="96%" />
+    <img src="docs/images/editor-offline-preview.png" alt="离线画布界面预览：实时联动 AI 并展开左侧制造业普通流程图图库" width="96%" />
   </a>
 </p>
 
 ---
 
-## 快速安装与使用
+## 快速上手（5 分钟装好）
 
-### 方式一（强烈推荐，完美体验）：下载 Release Windows 三端完整包
+怎么选最适合你的安装方式？
+- **Windows 用户（强烈推荐）**：用下面的 **方式一（完整一键包）**，自带离线画布、专属图标库和一键配置脚本，体验最完整。
+- **macOS / Linux 用户，或只想轻量试用**：用 **方式二（纯规则包）**，一行命令即可装进你的 AI 客户端。
 
-包含定制离线 **draw.io 32.0.2 + Next AI Draw.io 0.4.15 MCP + 中文 V1.9 Skill + 一键配置脚本**（免 `npm install`，修复了官方 draw.io 中 `58` 线端缩进、新建图冲掉精排折点等问题，自带左侧「普通流程图」制造业图库）。
+### 方式一：Windows 完整一键包（推荐，体验最完整）
 
-1. **前置条件**：安装 **[Node.js 24 LTS+](https://nodejs.org/)**（必须 `>= 24`，终端 `node -v` 核实；使用 `nvm`/`fnm` 的请将默认版本切至 24+）。
-2. **下载压缩包**：前往 **[Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)** 下载 **`manufacturing-flowchart-kit-v1.9-win-zh.zip`**（约 36.9 MB），解压到无空格短路径（如 `D:\flowchart-kit\`）。
-3. **30 秒冒烟**：双击 `软件\打开随包示例.cmd`，浏览器弹出离线画布且左侧有「普通流程图」图库即就绪。
-4. **一键接三端**：双击根目录 **`一键配置三端.cmd`**（免管理员权限，改前自动生成 `.bak` 备份）：
-   - **Codex**：自动复制 Skill 到 `%USERPROFILE%\.codex\skills\flowchart-drawing` 并无损写入 `config.toml`（单引号路径防反斜杠转义，自动提示旧版 `drawio@drawio` 插件冲突）；
-   - **Antigravity**：合并登记 `%USERPROFILE%\.gemini\config\skills.json`，并在 `plugins\next-ai-drawio\` 建独立插件（不碰全局 `mcp_config.json`）；
-   - **DSH**：自动同步 Skill 到 `%USERPROFILE%\.dsh\skills\flowchart-drawing`（热生效），屏幕打印 5 项参数供你粘贴到 DSH Web 的 **`Settings → MCP`**（不覆盖原有 MCP，不碰托管的 `AGENTS.md`）。
-5. **重启并验收**：重启 Codex / Antigravity，新对话发送：
-   > 请使用 `flowchart-drawing` 技能，按 `D:\flowchart-kit\示例\业务材料.md` 绘制首件检验与返工流程图，调用 `start_session` 打开实时画布，并导出可编辑 `.drawio` 和 PNG。
+1. **安装 Node.js 24+**
+   - 去 [Node.js 官网](https://nodejs.org/) 下载安装 **24 或更高版本**（装好后打开终端输入 `node -v`，看到 `v24` 开头即可；如果你用 `nvm` / `fnm` 管理多版本，记得把默认版本切到 24+）。
+2. **下载并解压**
+   - 打开 **[v1.9.0 下载页](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)**，下载 **`manufacturing-flowchart-kit-v1.9-win-zh.zip`**（约 36.9 MB）。
+   - 解压到一个简短、没有空格的文件夹（比如 `D:\flowchart-kit\`）。
+3. **先双击看看示例画布**
+   - 打开解压后的文件夹，双击 **`软件\打开随包示例.cmd`**。
+   - 浏览器自动弹出「首件检验与返工」流程图，且左侧能看到「普通流程图」图形库，就说明画布已经准备好了（看完按 `Ctrl+C` 关掉黑框即可）。
+4. **一键接入你的 AI 工具**
+   - 双击根目录的 **`一键配置三端.cmd`**，按屏幕提示回车即可（修改任何已有配置前都会自动留一份 `.bak` 备份，不用担心弄坏原环境）：
+     - **Codex / Antigravity**：全自动帮你装好画图规范并接通实时画布，重启软件就能直接用；
+     - **DSH**：画图规范会自动同步生效；实时画布服务按屏幕打印的 5 行参数，复制到 DSH 网页的 **`Settings（设置）→ MCP`** 保存即可。
+5. **发一句测试指令，马上出图**
+   - 重启 Codex / Antigravity 后，新开对话把下面这句话直接发给 AI：
+     > 请使用 `flowchart-drawing` 技能，按 `D:\flowchart-kit\示例\业务材料.md` 绘制首件检验与返工流程图，打开实时画布，并导出可编辑 `.drawio` 和 PNG。
 
 ---
 
-### 方式二（轻量版）：仅装纯 Skill（macOS / Linux / Windows 通用）
+### 方式二：轻量版（只装画图规范，全平台通用）
 
-如果你只打算用官方 draw.io 桌面版/网页版看图，或已经自己配好了 `next-ai-drawio` MCP：
+如果你用 macOS / Linux，或者已经有自己的 draw.io 软件，只需一行命令安装画图规范（中英文都在里面）：
 
 ```bash
-# 一行命令安装（支持 Codex / Claude Code / Cursor 等主流 Agent 客户端）
+# 一行命令安装（支持 Codex / Claude Code / Cursor 等）
 npx skills add JoJo-LeanDigitalization/manufacturing-flowchart-skill
 
-# 或直接克隆仓库
+# 或者直接下载仓库代码
 git clone https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill.git
 ```
 
-或直接在 [Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) 下载纯 Skill 压缩包（`flowchart-drawing-v1.9-zh.zip` / `flowchart-drawing-v1.9-en.zip`），把 `flowchart-drawing` 目录放到对应客户端位置即可：
-- **Codex**：`~/.codex/skills/flowchart-drawing`
-- **Antigravity**：在 `~/.gemini/config/skills.json` 指向 `skills/` 目录（或复制到 `~/.gemini/config/skills/`）
-- **DSH**：`~/.dsh/skills/flowchart-drawing`（或 `~/.agents/skills/`）
+也可以在 [v1.9.0 下载页](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) 直接下载纯规范压缩包（中文 `flowchart-drawing-v1.9-zh.zip` / 英文 `flowchart-drawing-v1.9-en.zip`），解压放进对应客户端的 Skills 目录：
+- **Codex**：`~/.codex/skills/`
+- **Antigravity**：在 `~/.gemini/config/skills.json` 指向 `skills/` 目录（或放进 `~/.gemini/config/skills/`）
+- **DSH**：`~/.dsh/skills/`（或 `~/.agents/skills/`）
 - **Claude Code / Cursor**：`~/.claude/skills/` 或项目 `.cursor/skills/`
 
-> 提示：纯 Skill 模式下内联 `stencil(...)` 小图标在官方 draw.io 也能正常显示；但实时画布预览、左栏定制图库、`58` 人工信息流线端贴合补丁及 `audit-layout.cjs` 自动图面审计依赖方式一的配套软件。
+> 小提示：只装纯规范包也能正常画出带业务小图标的标准 `.drawio` 文件，并用官方 draw.io 打开；如果想体验「AI 边画边实时预览 + 左侧专属制造业图库 + 自动排版检查」，推荐使用方式一的完整包。
 
 ---
 
-## 进阶：运行自动图面审计脚本（可选）
+<details>
+<summary><strong>进阶可选：运行自动排错脚本（日常画图不需要装，展开查看命令）</strong></summary>
 
-日常画图只需浏览器实时预览 + 导出，不需要装 Playwright。如需做像素级穿线/压框/箭尖自动验收：
+日常画图只需在浏览器里实时看图并导出，不需要额外装任何东西。如果你想对重要图纸跑一遍全自动排版体检（检查线穿字、线压框、箭尖歪斜、标题超框）：
 
 ```bash
-# 1. 接线与折点对照（需 Python 3）
+# 1. 对照初稿与保存图，检查连线有没有跑偏（需 Python 3）
 python3 skills/flowchart-drawing/scripts/compare-connections.py "首绘底稿.xml" "首图.drawio"
 
-# 2. 18 项渲染后几何审计（需 Node 24 + Playwright + 本机 Chrome/Edge）
+# 2. 启动真实画布跑 18 项排版体检（需 Node 24 + Playwright + 本机 Chrome/Edge）
 node skills/flowchart-drawing/scripts/audit-layout.cjs "首图.drawio" "/路径/套件根目录" --include-titles
 ```
 
-详细指标定义与 L4 评测结果见 [evals/README.md](evals/README.md)。
+完整的 18 项检查指标和盲测结果记录在 [实测质量报告](evals/README.md)。
+
+</details>
 
 ---
 
-## 许可与致谢
+## 开源协议与第三方说明
 
-- 本仓库原创 Skill、校验脚本、启动配置脚本与评测文档采用 **Apache-2.0** 协议（见 [LICENSE](LICENSE)）。
-- Release 完整包所包含的上游开源组件（Next AI Draw.io `0.4.15`、draw.io `32.0.2`、Marked `17.0.5`）版权声明、定制改动清单及 draw.io 图形资产限制条款详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 本项目原创的绘图规范、自动检查脚本与一键配置工具均采用 **Apache-2.0** 协议免费开源（见 [LICENSE](LICENSE)）。
+- 完整安装包中附带的开源编辑器组件（Next AI Draw.io `0.4.15`、draw.io `32.0.2`、Marked `17.0.5`）版权声明、定制改动及 draw.io 图形条款见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ---
 
 ## 关于作者与联系合作
 
-由 **jojo**（[@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。
+由 **jojo**（[@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)）开源维护 —— 精益数字化工程师，长期做 **制造业 MES 需求梳理、现场驻场交付（FDE）** 与可落地的 AI 工作流。
 
-- **技术交流、使用答疑与案例分享**：[GitHub Discussions](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
-- **问题反馈与改进建议**：[GitHub Issues](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/issues)
-- **MES 流程梳理 / FDE 驻场合作 / 商务联系**：[782876500@qq.com](mailto:782876500@qq.com)
+- **使用提问、效果晒图与交流**：[GitHub Discussions（交流区）](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/discussions)
+- **报错反馈与功能建议**：[GitHub Issues（问题反馈）](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/issues)
+- **MES 流程梳理 / 驻场交付 / 合作交流**：[782876500@qq.com](mailto:782876500@qq.com)
