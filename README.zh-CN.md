@@ -2,8 +2,8 @@
 
 [English](README.md) | **简体中文**
 
-[![版本](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)
-[![CI (Windows)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml)
+[![版本](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
+[![CI (Windows)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
 [![协议](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![L4 盲测](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![适配客户端](https://img.shields.io/badge/支持-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#快速安装与使用)
@@ -54,7 +54,7 @@
 包含定制离线 **draw.io 32.0.2 + Next AI Draw.io 0.4.15 MCP + 中文 V1.9 Skill + 一键配置脚本**（免 `npm install`，修复了官方 draw.io 中 `58` 线端缩进、新建图冲掉精排折点等问题，自带左侧「普通流程图」制造业图库）。
 
 1. **前置条件**：安装 **[Node.js 24 LTS+](https://nodejs.org/)**（必须 `>= 24`，终端 `node -v` 核实；使用 `nvm`/`fnm` 的请将默认版本切至 24+）。
-2. **下载压缩包**：前往 **[Releases `v1.9.0`](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)** 下载 **`manufacturing-flowchart-kit-v1.9-win-zh.zip`**（约 36.9 MB），解压到无空格短路径（如 `D:\flowchart-kit\`）。
+2. **下载压缩包**：前往 **[Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)** 下载 **`manufacturing-flowchart-kit-v1.9-win-zh.zip`**（约 36.9 MB），解压到无空格短路径（如 `D:\flowchart-kit\`）。
 3. **30 秒冒烟**：双击 `软件\打开随包示例.cmd`，浏览器弹出离线画布且左侧有「普通流程图」图库即就绪。
 4. **一键接三端**：双击根目录 **`一键配置三端.cmd`**（免管理员权限，改前自动生成 `.bak` 备份）：
    - **Codex**：自动复制 Skill 到 `%USERPROFILE%\.codex\skills\flowchart-drawing` 并无损写入 `config.toml`（单引号路径防反斜杠转义，自动提示旧版 `drawio@drawio` 插件冲突）；
@@ -71,13 +71,13 @@
 
 ```bash
 # 一行命令安装（支持 Codex / Claude Code / Cursor 等主流 Agent 客户端）
-npx skills add aa15679111150-cloud/manufacturing-flowchart-skill
+npx skills add JoJo-LeanDigitalization/manufacturing-flowchart-skill
 
 # 或直接克隆仓库
-git clone https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill.git
+git clone https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill.git
 ```
 
-或直接在 [Releases `v1.9.0`](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0) 下载纯 Skill 压缩包（`flowchart-drawing-v1.9-zh.zip` / `flowchart-drawing-v1.9-en.zip`），把 `flowchart-drawing` 目录放到对应客户端位置即可：
+或直接在 [Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) 下载纯 Skill 压缩包（`flowchart-drawing-v1.9-zh.zip` / `flowchart-drawing-v1.9-en.zip`），把 `flowchart-drawing` 目录放到对应客户端位置即可：
 - **Codex**：`~/.codex/skills/flowchart-drawing`
 - **Antigravity**：在 `~/.gemini/config/skills.json` 指向 `skills/` 目录（或复制到 `~/.gemini/config/skills/`）
 - **DSH**：`~/.dsh/skills/flowchart-drawing`（或 `~/.agents/skills/`）
@@ -112,4 +112,4 @@ node skills/flowchart-drawing/scripts/audit-layout.cjs "首图.drawio" "/路径/
 
 ## 关于作者
 
-由 **jojo**（[@aa15679111150-cloud](https://github.com/aa15679111150-cloud)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。欢迎提 Issue / Discussion 交流制造流程规范与 Skill 评测经验。
+由 **jojo**（[@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。欢迎提 Issue / Discussion 交流制造流程规范与 Skill 评测经验。

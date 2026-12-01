@@ -10,4 +10,4 @@ This directory contains the lightweight source scripts used to launch the offlin
 | `帮助.mjs` | Local HTTP handbook renderer and MCP resource registrar (`skill://flowchart-drawing/{start,rules,review}`). |
 
 > **Looking for the ready-to-run offline editor bundle (with patched draw.io 32.0.2 & custom manufacturing sidebar library pre-installed)?**
-> Download **`manufacturing-flowchart-kit-v1.9-win-zh.zip`** from the [v1.9.0 GitHub Release](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0) — no `npm install` required.
+> Download **`manufacturing-flowchart-kit-v1.9-win-zh.zip`** from the [v1.9.0 GitHub Release](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0) — no `npm install` required.

@@ -2,8 +2,8 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![Version](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)
-[![CI (Windows)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)
+[![CI (Windows)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![L4 Eval](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![Clients](https://img.shields.io/badge/works%20with-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#quick-start)
@@ -56,7 +56,7 @@ Choose the track that fits your setup:
 Gives you the **full experience**: live offline draw.io 32.0.2 canvas via MCP (`start_session` auto-opens your browser), custom manufacturing sidebar palette (`普通流程图`), patched `58` endpoint alignment, preserved waypoints, and a **one-click 3-client configurator** (zero `npm install`).
 
 1. Install **Node.js 24 LTS+** from [nodejs.org](https://nodejs.org/) (`node -v` must be `>= 24`).
-2. Download **[`manufacturing-flowchart-kit-v1.9-win-zh.zip`](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)** (~36.9 MB) from **Releases** and extract to a short path without spaces (e.g. `D:\flowchart-kit\`).
+2. Download **[`manufacturing-flowchart-kit-v1.9-win-zh.zip`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0)** (~36.9 MB) from **Releases** and extract to a short path without spaces (e.g. `D:\flowchart-kit\`).
 3. Double-click `软件\打开随包示例.cmd` — confirm your browser opens the offline editor with the sample flowchart.
 4. Double-click **`一键配置三端.cmd`** at the package root:
    - **Codex**: copies Skill to `%USERPROFILE%\.codex\skills\flowchart-drawing` & safely merges `[mcp_servers.next-ai-drawio]` into `config.toml` (auto-backed up).
@@ -70,13 +70,13 @@ If you already use desktop/web draw.io or your own `next-ai-drawio` MCP server a
 
 ```bash
 # One-line install via the Agent Skills CLI (works for Codex / Claude Code / Cursor / etc.)
-npx skills add aa15679111150-cloud/manufacturing-flowchart-skill
+npx skills add JoJo-LeanDigitalization/manufacturing-flowchart-skill
 
 # Or clone directly
-git clone https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill.git
+git clone https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill.git
 ```
 
-Or download standalone ZIPs from [Releases `v1.9.0`](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0):
+Or download standalone ZIPs from [Releases `v1.9.0`](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/releases/tag/v1.9.0):
 - Chinese Skill: `flowchart-drawing-v1.9-zh.zip`
 - English Skill: `flowchart-drawing-v1.9-en.zip`
 
@@ -144,4 +144,4 @@ manufacturing-flowchart-skill/
 
 ## Author
 
-Built by **jojo** ([@aa15679111150-cloud](https://github.com/aa15679111150-cloud)) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows. Issues, PRs, and manufacturing workflow feedback are welcome.
+Built by **jojo** ([@JoJo-LeanDigitalization](https://github.com/JoJo-LeanDigitalization)) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows. Issues, PRs, and manufacturing workflow feedback are welcome.
