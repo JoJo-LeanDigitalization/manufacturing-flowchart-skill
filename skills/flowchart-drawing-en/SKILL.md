@@ -2,7 +2,7 @@
 name: flowchart-drawing-en
 description: Draw, redraw, revise, or review editable draw.io manufacturing and business process flowcharts. Check role handoffs, system acknowledgments, and release conditions. Use for English briefs (use flowchart-drawing for Chinese). Excludes software architecture diagrams, Mermaid sketches, ER diagrams, class diagrams, Mermaid-only conversion, and PNG export-only requests.
 metadata:
-  author: "aa15679111150-cloud"
+  author: "jojo"
   tags: "flowchart, manufacturing, draw.io"
   language: "en"
   version: "1.9"

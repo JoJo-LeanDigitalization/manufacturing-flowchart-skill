@@ -1,0 +1,147 @@
+name: CI (Windows)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows-verify:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify Markdown links, SKILL frontmatter, and compare-connections.py
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8 = "1"
+          python -c @"
+          import re, subprocess, sys
+          from pathlib import Path
+
+          repo = Path('.')
+          # 1. Markdown relative links
+          link_pat = re.compile(r'(?:!?\[[^\]]*\]\(([^)]+)\)|(?:src|href)=\"([^\"]+)\")')
+          broken = []
+          for mf in sorted(repo.rglob('*.md')):
+              txt = mf.read_text('utf-8')
+              for m in link_pat.finditer(txt):
+                  target = (m.group(1) or m.group(2) or '').strip()
+                  if not target or target.startswith(('http://', 'https://', 'mailto:', '#', 'skill://')):
+                      continue
+                  tpath = target.split('#', 1)[0].strip('<>')
+                  if not tpath:
+                      continue
+                  if not (mf.parent / tpath).resolve().exists():
+                      broken.append((str(mf), target))
+          assert not broken, f'Broken relative links: {broken}'
+          print('Markdown relative links OK (0 broken)')
+
+          # 2. Skill frontmatter check
+          for sk in ['skills/flowchart-drawing/SKILL.md', 'skills/flowchart-drawing-en/SKILL.md']:
+              txt = Path(sk).read_text('utf-8')
+              assert txt.startswith('---\n') or txt.startswith('---\r\n'), f'Missing frontmatter: {sk}'
+              assert 'version: \"1.9\"' in txt, f'Missing V1.9 version in {sk}'
+              assert 'author: \"jojo\"' in txt, f'Unexpected author in {sk}'
+          print('Bilingual SKILL.md frontmatter OK')
+
+          # 3. compare-connections.py self-identity check on Windows UTF-8 filename
+          sample = 'examples/first-article-inspection/首件检验与返工.drawio'
+          for script in [
+              'skills/flowchart-drawing/scripts/compare-connections.py',
+              'skills/flowchart-drawing-en/scripts/compare-connections.py',
+          ]:
+              res = subprocess.run([sys.executable, script, sample, sample], capture_output=True, text=True)
+              assert res.returncode == 0, f'{script} failed: {res.stdout} {res.stderr}'
+          print('compare-connections.py OK on Windows')
+          "@
+
+      - name: Test 一键配置三端.cmd & setup-ai.cjs on real Windows cmd.exe
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8 = "1"
+          $kit = Join-Path $env:RUNNER_TEMP "flowchart-kit"
+          $homeFresh = Join-Path $env:RUNNER_TEMP "win-home-fresh"
+          $homeExist = Join-Path $env:RUNNER_TEMP "win-home-exist"
+
+          # Stage mock kit layout identical to Release ZIP
+          New-Item -ItemType Directory -Force -Path "$kit\Skill", "$kit\软件\node_modules\@next-ai-drawio\mcp-server\dist", "$kit\维护档案\flowchart-drawing\references" | Out-Null
+          Copy-Item -Recurse -Force "skills\flowchart-drawing" "$kit\Skill\flowchart-drawing"
+          Copy-Item -Force "launcher\setup-ai.cjs" "$kit\软件\setup-ai.cjs"
+          Copy-Item -Force "launcher\接入AI.cjs" "$kit\软件\接入AI.cjs"
+          Copy-Item -Force "launcher\一键配置三端.cmd" "$kit\一键配置三端.cmd"
+          Set-Content -Encoding utf8 "$kit\软件\node_modules\@next-ai-drawio\mcp-server\dist\index.js" "// stub"
+          Set-Content -Encoding utf8 "$kit\维护档案\flowchart-drawing\references\authoring.md" "# authoring stub"
+
+          # Case 1: Fresh install via real Windows cmd.exe batch file
+          $env:NO_PAUSE = "1"
+          cmd /c "`"$kit\一键配置三端.cmd`" --targets all --no-prompt --home `"$homeFresh`""
+          if ($LASTEXITCODE -ne 0) { throw "Fresh install failed with exit code $LASTEXITCODE" }
+
+          # Case 2: Existing config merge, conflict warning, backup, and idempotency (run twice)
+          New-Item -ItemType Directory -Force -Path "$homeExist\.codex", "$homeExist\.gemini\config", "$homeExist\.dsh" | Out-Null
+          Set-Content -Encoding utf8 "$homeExist\.codex\config.toml" @"
+          model = "gpt-6.2-sol"
+
+          [mcp_servers.other-tool]
+          command = "python"
+          args = ["other.py"]
+
+          [plugins."drawio@drawio"]
+          enabled = true
+          "@
+          Set-Content -Encoding utf8 "$homeExist\.gemini\config\skills.json" '{"entries":[{"path":"C:\\existing\\skills"}]}'
+          Set-Content -Encoding utf8 "$homeExist\.gemini\config\config.json" '{"plugins":{"next-ai-drawio":{"enabled":false}}}'
+          Set-Content -Encoding utf8 "$homeExist\.dsh\AGENTS.md" "# Managed by dsh-project-panel"
+
+          cmd /c "`"$kit\一键配置三端.cmd`" --targets all --no-prompt --home `"$homeExist`""
+          if ($LASTEXITCODE -ne 0) { throw "Existing merge run 1 failed" }
+          cmd /c "`"$kit\一键配置三端.cmd`" --targets all --no-prompt --home `"$homeExist`""
+          if ($LASTEXITCODE -ne 0) { throw "Idempotent run 2 failed" }
+
+          # Validate generated TOML (with real Windows backslashes!) via Python 3.12 tomllib & JSON
+          python -c @"
+          import json, os, tomllib
+          from pathlib import Path
+
+          kit = Path(os.environ['RUNNER_TEMP']) / 'flowchart-kit'
+          fresh = Path(os.environ['RUNNER_TEMP']) / 'win-home-fresh'
+          exist = Path(os.environ['RUNNER_TEMP']) / 'win-home-exist'
+
+          # Check Fresh
+          t1 = tomllib.loads((fresh / '.codex/config.toml').read_text('utf-8'))
+          assert t1['mcp_servers']['next-ai-drawio']['command'] == 'node'
+          assert t1['mcp_servers']['next-ai-drawio']['args'][0] == str(kit / '软件' / '接入AI.cjs')
+          assert (fresh / '.codex/skills/flowchart-drawing/SKILL.md').exists()
+          assert (fresh / '.dsh/skills/flowchart-drawing/SKILL.md').exists()
+          s1 = json.loads((fresh / '.gemini/config/skills.json').read_text('utf-8'))
+          assert len(s1['entries']) == 1 and s1['entries'][0]['path'] == str(kit / 'Skill')
+          m1 = json.loads((fresh / '.gemini/config/plugins/next-ai-drawio/mcp_config.json').read_text('utf-8'))
+          assert m1['mcpServers']['server']['args'][0] == str(kit / '软件' / '接入AI.cjs')
+
+          # Check Existing + Idempotency
+          raw_t2 = (exist / '.codex/config.toml').read_text('utf-8')
+          t2 = tomllib.loads(raw_t2)
+          assert 'other-tool' in t2['mcp_servers']
+          assert 'next-ai-drawio' in t2['mcp_servers']
+          assert raw_t2.count('[mcp_servers.next-ai-drawio]') == 1
+          s2 = json.loads((exist / '.gemini/config/skills.json').read_text('utf-8'))
+          assert len(s2['entries']) == 2
+          assert (exist / '.dsh/AGENTS.md').read_text('utf-8').strip() == '# Managed by dsh-project-panel'
+          baks = list((exist / '.codex').glob('config.toml.bak-*'))
+          assert len(baks) >= 1, 'Expected backup of existing config.toml'
+          assert (kit / '软件/DSH-MCP配置参考.txt').exists()
+          print('ALL REAL WINDOWS CMD + TOML + JSON + IDEMPOTENCY ASSERTIONS PASSED!')
+          "@

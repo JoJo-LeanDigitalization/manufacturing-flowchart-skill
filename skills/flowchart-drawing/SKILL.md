@@ -2,7 +2,7 @@
 name: flowchart-drawing
 description: 新绘、重绘、修订、复核制造或业务 draw.io 流程图，检查岗位交接、系统回执和放行条件。适用于画业务流程、审图和修图。不适用于软件架构图、Mermaid 简图、ER 图或类图。仅用于中文委托（英文委托用 flowchart-drawing-en）。不用于仅转 Mermaid 或仅原样导出 PNG。
 metadata:
-  author: "aa15679111150-cloud"
+  author: "jojo"
   tags: "流程图, 制造流程, draw.io"
   language: "zh-CN"
   version: "1.9"

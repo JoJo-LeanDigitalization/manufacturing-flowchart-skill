@@ -3,6 +3,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![Version](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)
+[![CI (Windows)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![L4 Eval](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![Clients](https://img.shields.io/badge/works%20with-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#quick-start)
@@ -68,6 +69,10 @@ Gives you the **full experience**: live offline draw.io 32.0.2 canvas via MCP (`
 If you already use desktop/web draw.io or your own `next-ai-drawio` MCP server and just want the **V1.9 Skill** (Chinese and/or English):
 
 ```bash
+# One-line install via the Agent Skills CLI (works for Codex / Claude Code / Cursor / etc.)
+npx skills add aa15679111150-cloud/manufacturing-flowchart-skill
+
+# Or clone directly
 git clone https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill.git
 ```
 
@@ -139,4 +144,4 @@ manufacturing-flowchart-skill/
 
 ## Author
 
-Built by [@aa15679111150-cloud](https://github.com/aa15679111150-cloud) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows. Issues, PRs, and manufacturing workflow feedback are welcome.
+Built by **jojo** ([@aa15679111150-cloud](https://github.com/aa15679111150-cloud)) — Lean Digitalization Engineer focused on **Manufacturing MES Forward Deployed Engineering (FDE)** and deterministic AI Agent workflows. Issues, PRs, and manufacturing workflow feedback are welcome.

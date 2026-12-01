@@ -3,6 +3,7 @@
 [English](README.md) | **简体中文**
 
 [![版本](https://img.shields.io/badge/version-v1.9.0-125e72)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/releases/tag/v1.9.0)
+[![CI (Windows)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill/actions/workflows/ci.yml)
 [![协议](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![L4 盲测](https://img.shields.io/badge/L4%20pass%5E3-3%2F3%20(100%25)-2e7d32)](evals/README.md)
 [![适配客户端](https://img.shields.io/badge/支持-Codex%20%7C%20Antigravity%20%7C%20DSH%20%7C%20Claude%20Code-333)](#快速安装与使用)
@@ -69,6 +70,10 @@
 如果你只打算用官方 draw.io 桌面版/网页版看图，或已经自己配好了 `next-ai-drawio` MCP：
 
 ```bash
+# 一行命令安装（支持 Codex / Claude Code / Cursor 等主流 Agent 客户端）
+npx skills add aa15679111150-cloud/manufacturing-flowchart-skill
+
+# 或直接克隆仓库
 git clone https://github.com/aa15679111150-cloud/manufacturing-flowchart-skill.git
 ```
 
@@ -107,4 +112,4 @@ node skills/flowchart-drawing/scripts/audit-layout.cjs "首图.drawio" "/路径/
 
 ## 关于作者
 
-由 [@aa15679111150-cloud](https://github.com/aa15679111150-cloud) 维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。欢迎提 Issue / Discussion 交流制造流程规范与 Skill 评测经验。
+由 **jojo**（[@aa15679111150-cloud](https://github.com/aa15679111150-cloud)）维护 —— 精益数字化工程师，专注 **制造业 MES 前线驻场交付（FDE）** 与可验证的工程化 AI Agent 工作流。欢迎提 Issue / Discussion 交流制造流程规范与 Skill 评测经验。
